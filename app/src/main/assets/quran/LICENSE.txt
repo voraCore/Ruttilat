@@ -1,0 +1,48 @@
+HAFS — requested from its publisher
+
+Quran content source: Quran.com / Quran Foundation
+https://quran.com
+https://api.quran.com/api/v4
+
+No text of Hafs, chapter dataset, or offline Mushaf of Hafs is bundled with this
+application. The app requests Quran.com resources over HTTPS and stores catalog
+data and user-requested offline packages in its private storage. Saved project
+documents and exported project JSON contain references and editing settings.
+
+Quran content is not licensed here as application source code. Use of Quran.com
+content remains governed by the publisher's applicable terms:
+https://api-docs.quran.com/legal/developer-terms/
+https://quran.com/terms-and-conditions
+
+Attribution: Quran Foundation. Quran text is displayed exactly as received in
+the text_uthmani field. Word references and user editing settings are stored
+separately from the source text. Finished video exports credit the source as
+described in the application.
+
+
+WARSH — bundled
+
+warsh.txt         the 604 pages of the Madinah Mushaf of Warsh from Nafi, line by line
+warsh-shapes.bin  the place of each glyph in each word, recorded from the unmodified font
+VerseMap tables   the verses of Hafs that hold the same words
+
+Data from quran-text by Quran.ws, licensed under CC BY 4.0.
+Source: https://github.com/quran-ws/quran-text (commit c5b9936,
+data/mushaf/warsh.json and data/ayah-map.json)
+Licence: https://creativecommons.org/licenses/by/4.0/
+Changes: the lines were written to a plain text file without their keys. No
+letter, mark, pause sign, sajdah sign or division sign was changed, and each
+stands in the place that file gives it.
+
+The text and the typeface themselves belong to the King Fahd Glorious Quran
+Printing Complex, whose terms are in fonts/KFGQPC-Hafs-EULA.txt and
+fonts/KFGQPC-Warsh-NOTICE.txt. The BSD licence of the application covers neither.
+
+
+WORD TIMING
+
+Word and verse timing of some recordings, Warsh among them, is read from
+QUD Technologies - Qur'anic Universal Audio (https://qud.dev) when it is needed.
+It is not bundled and not republished, and every feature that uses it is free.
+
+This notice records provenance; it does not grant an independent data license.

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ruttilat_window">#0B1B22</color>
+    <color name="ruttilat_ink_top">#FFFFFF</color>
+    <color name="ruttilat_ink_bottom">#F1E4CB</color>
+    <color name="ruttilat_dot_top">#FF9674</color>
+    <color name="ruttilat_dot_bottom">#F4683F</color>
+    <color name="ruttilat_vowel">#7ED2E0</color>
+</resources>

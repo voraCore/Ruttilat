@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The launcher icon keeps its own ground, so its colours never change with the theme. -->
+    <color name="ruttilat_icon_ground_top">#FEFBF3</color>
+    <color name="ruttilat_icon_ground_bottom">#EADFC8</color>
+    <color name="ruttilat_icon_ink_top">#17809A</color>
+    <color name="ruttilat_icon_ink_bottom">#06303F</color>
+    <color name="ruttilat_icon_dot_top">#F9805C</color>
+    <color name="ruttilat_icon_dot_bottom">#DB4B2A</color>
+    <color name="ruttilat_icon_vowel">#1A88A2</color>
+    <!-- Everywhere else the word stands with no ground: deep tones by day, bright ones by night. -->
+    <color name="ruttilat_window">#F7F0E1</color>
+    <color name="ruttilat_ink_top">#17809A</color>
+    <color name="ruttilat_ink_bottom">#06303F</color>
+    <color name="ruttilat_dot_top">#F9805C</color>
+    <color name="ruttilat_dot_bottom">#DB4B2A</color>
+    <color name="ruttilat_vowel">#1A88A2</color>
+</resources>

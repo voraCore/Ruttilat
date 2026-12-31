@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The letters are written from right to left, their dots are pressed, then the vowels: damma, shadda, kasra, fatha, sukun. 980 ms in all. -->
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/ruttilat_mark_pieces">
+    <target android:name="letter_ra_stroke_1">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="pathData" android:valueType="pathType" android:startOffset="0" android:duration="107"
+                android:valueFrom="M9.5,3.9H10.6V3.9H9.5Z" android:valueTo="M9.5,3.9H10.6V9.15H9.5Z" android:interpolator="@interpolator/ruttilat_start" />
+        </aapt:attr>
+    </target>
+    <target android:name="letter_ra_stroke_2">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="pathData" android:valueType="pathType" android:startOffset="107" android:duration="84"
+                android:valueFrom="M9.6,8.05H9.6V9.15H9.6Z" android:valueTo="M5.5,8.05H9.6V9.15H5.5Z" android:interpolator="@android:interpolator/linear" />
+        </aapt:attr>
+    </target>
+    <target android:name="letters_ta_lam_ta_stroke_1">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="pathData" android:valueType="pathType" android:startOffset="201" android:duration="63"
+                android:valueFrom="M7.45,3.9H8.55V3.9H7.45Z" android:valueTo="M7.45,3.9H8.55V7.05H7.45Z" android:interpolator="@android:interpolator/linear" />
+        </aapt:attr>
+    </target>
+    <target android:name="letters_ta_lam_ta_stroke_2">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="pathData" android:valueType="pathType" android:startOffset="263" android:duration="151"
+                android:valueFrom="M7.5,5.95H7.5V7.05H7.5Z" android:valueTo="M-0.05,5.95H7.5V7.05H-0.05Z" android:interpolator="@android:interpolator/linear" />
+        </aapt:attr>
+    </target>
+    <target android:name="letters_ta_lam_ta_stroke_3">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="pathData" android:valueType="pathType" android:startOffset="332" android:duration="125"
+                android:valueFrom="M4.55,6.05H5.65V6.05H4.55Z" android:valueTo="M4.55,-0.05H5.65V6.05H4.55Z" android:interpolator="@interpolator/ruttilat_end" />
+        </aapt:attr>
+    </target>
+    <target android:name="letters_ta_lam_ta_stroke_4">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="pathData" android:valueType="pathType" android:startOffset="406" android:duration="54"
+                android:valueFrom="M-0.05,6H1.05V6H-0.05Z" android:valueTo="M-0.05,3.9H1.05V6H-0.05Z" android:interpolator="@interpolator/ruttilat_end" />
+        </aapt:attr>
+    </target>
+    <target android:name="dot_first_right_press">
+        <aapt:attr name="android:animation">
+            <set>
+            <objectAnimator android:propertyName="scaleX" android:valueType="floatType" android:startOffset="365" android:duration="130" android:valueFrom="0" android:valueTo="1" android:interpolator="@interpolator/ruttilat_press" />
+            <objectAnimator android:propertyName="scaleY" android:valueType="floatType" android:startOffset="365" android:duration="130" android:valueFrom="0" android:valueTo="1" android:interpolator="@interpolator/ruttilat_press" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="dot_first_left_press">
+        <aapt:attr name="android:animation">
+            <set>
+            <objectAnimator android:propertyName="scaleX" android:valueType="floatType" android:startOffset="400" android:duration="130" android:valueFrom="0" android:valueTo="1" android:interpolator="@interpolator/ruttilat_press" />
+            <objectAnimator android:propertyName="scaleY" android:valueType="floatType" android:startOffset="400" android:duration="130" android:valueFrom="0" android:valueTo="1" android:interpolator="@interpolator/ruttilat_press" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="dot_last_right_press">
+        <aapt:attr name="android:animation">
+            <set>
+            <objectAnimator android:propertyName="scaleX" android:valueType="floatType" android:startOffset="470" android:duration="130" android:valueFrom="0" android:valueTo="1" android:interpolator="@interpolator/ruttilat_press" />
+            <objectAnimator android:propertyName="scaleY" android:valueType="floatType" android:startOffset="470" android:duration="130" android:valueFrom="0" android:valueTo="1" android:interpolator="@interpolator/ruttilat_press" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="dot_last_left_press">
+        <aapt:attr name="android:animation">
+            <set>
+            <objectAnimator android:propertyName="scaleX" android:valueType="floatType" android:startOffset="505" android:duration="130" android:valueFrom="0" android:valueTo="1" android:interpolator="@interpolator/ruttilat_press" />
+            <objectAnimator android:propertyName="scaleY" android:valueType="floatType" android:startOffset="505" android:duration="130" android:valueFrom="0" android:valueTo="1" android:interpolator="@interpolator/ruttilat_press" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="damma_stroke_1">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="pathData" android:valueType="pathType" android:startOffset="560" android:duration="20"
+                android:valueFrom="M10.65,2.03H11.14V2.03H10.65Z" android:valueTo="M10.65,1.12H11.14V2.03H10.65Z" android:interpolator="@interpolator/ruttilat_start" />
+        </aapt:attr>
+    </target>
+    <target android:name="damma_stroke_2">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="pathData" android:valueType="pathType" android:startOffset="580" android:duration="23"
+                android:valueFrom="M10.77,1.12H10.77V1.61H10.77Z" android:valueTo="M9.72,1.12H10.77V1.61H9.72Z" android:interpolator="@android:interpolator/linear" />
+        </aapt:attr>
+    </target>
+    <target android:name="damma_stroke_3">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="pathData" android:valueType="pathType" android:startOffset="603" android:duration="20"
+                android:valueFrom="M9.72,1.49H10.21V1.49H9.72Z" android:valueTo="M9.72,1.49H10.21V2.4H9.72Z" android:interpolator="@android:interpolator/linear" />
+        </aapt:attr>
+    </target>
+    <target android:name="damma_stroke_4">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="pathData" android:valueType="pathType" android:startOffset="622" android:duration="14"
+                android:valueFrom="M10.09,1.91H10.09V2.4H10.09Z" android:valueTo="M10.09,1.91H10.77V2.4H10.09Z" android:interpolator="@android:interpolator/linear" />
+        </aapt:attr>
+    </target>
+    <target android:name="damma_stroke_5">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="pathData" android:valueType="pathType" android:startOffset="636" android:duration="32"
+                android:valueFrom="M10.65,1.91H11.14V1.91H10.65Z" android:valueTo="M10.65,1.91H11.14V3.3H10.65Z" android:interpolator="@android:interpolator/linear" />
+        </aapt:attr>
+    </target>
+    <target android:name="damma_stroke_6">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="pathData" android:valueType="pathType" android:startOffset="668" android:duration="32"
+                android:valueFrom="M10.77,2.81H10.77V3.3H10.77Z" android:valueTo="M9.36,2.81H10.77V3.3H9.36Z" android:interpolator="@interpolator/ruttilat_end" />
+        </aapt:attr>
+    </target>
+    <target android:name="shadda_stroke_1">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="pathData" android:valueType="pathType" android:startOffset="682" android:duration="92"
+                android:valueFrom="M9.02,-1.04H9.02V0.08H9.02Z" android:valueTo="M6.98,-1.04H9.02V0.08H6.98Z" android:interpolator="@interpolator/ruttilat_pen" />
+        </aapt:attr>
+    </target>
+    <target android:name="kasra_stroke_1">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="pathData" android:valueType="pathType" android:startOffset="762" android:duration="66"
+                android:valueFrom="M8.86,0.403H8.86V1.437H8.86Z" android:valueTo="M7.14,0.403H8.86V1.437H7.14Z" android:interpolator="@interpolator/ruttilat_pen" />
+        </aapt:attr>
+    </target>
+    <target android:name="fatha_stroke_1">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="pathData" android:valueType="pathType" android:startOffset="816" android:duration="70"
+                android:valueFrom="M6.035,-1.663H6.035V-0.578H6.035Z" android:valueTo="M4.165,-1.663H6.035V-0.578H4.165Z" android:interpolator="@interpolator/ruttilat_pen" />
+        </aapt:attr>
+    </target>
+    <target android:name="sukun_stroke_1">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="pathData" android:valueType="pathType" android:startOffset="866" android:duration="41"
+                android:valueFrom="M3.47,1.66H3.47V2.15H3.47Z" android:valueTo="M2.13,1.66H3.47V2.15H2.13Z" android:interpolator="@interpolator/ruttilat_start" />
+        </aapt:attr>
+    </target>
+    <target android:name="sukun_stroke_2">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="pathData" android:valueType="pathType" android:startOffset="907" android:duration="29"
+                android:valueFrom="M2.13,2.03H2.62V2.03H2.13Z" android:valueTo="M2.13,2.03H2.62V3H2.13Z" android:interpolator="@android:interpolator/linear" />
+        </aapt:attr>
+    </target>
+    <target android:name="sukun_stroke_3">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="pathData" android:valueType="pathType" android:startOffset="935" android:duration="29"
+                android:valueFrom="M2.5,2.51H2.5V3H2.5Z" android:valueTo="M2.5,2.51H3.47V3H2.5Z" android:interpolator="@android:interpolator/linear" />
+        </aapt:attr>
+    </target>
+    <target android:name="sukun_stroke_4">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="pathData" android:valueType="pathType" android:startOffset="964" android:duration="16"
+                android:valueFrom="M2.98,2.63H3.47V2.63H2.98Z" android:valueTo="M2.98,2.03H3.47V2.63H2.98Z" android:interpolator="@interpolator/ruttilat_end" />
+        </aapt:attr>
+    </target>
+</animated-vector>

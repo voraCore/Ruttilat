@@ -1,0 +1,26 @@
+<resources>
+    <string name="update_found">Доступна более новая версия Ruttilat</string>
+    <string name="update_size">%1$s МБ, а трафик этого соединения ограничен.</string>
+    <string name="update_download">Загрузить и установить</string>
+    <string name="update_loading">Загрузка новой версии</string>
+    <string name="update_progress">%1$s %% из %2$s МБ</string>
+    <string name="update_ready">Новая версия готова</string>
+    <string name="update_keeps">Окно установки остаётся на экране до конца, затем нажмите «Открыть». Ваши проекты и настройки сохранятся.</string>
+    <string name="update_waits">Установится после завершения чтения, монтажа или экспорта.</string>
+    <string name="update_refused">Установка не завершилась. Можно попробовать ещё раз.</string>
+    <string name="update_install">Установить</string>
+    <string name="update_check">Проверить последнюю версию</string>
+    <string name="update_title">Обновление Ruttilat</string>
+    <string name="update_version">%1$s · %2$s, %3$s</string>
+    <string name="update_installed">Установлена на устройстве: %1$s</string>
+    <string name="update_looking">Проверка последней версии</string>
+    <string name="update_latest">У вас последняя версия</string>
+    <string name="update_again">Проверить ещё раз</string>
+    <string name="update_unreachable">Не удалось проверить</string>
+    <string name="update_unreachable_about">Проверьте подключение к интернету и повторите попытку.</string>
+    <string name="update_broken">Загрузка не завершилась. Проверьте соединение, она продолжится с того же места.</string>
+    <string name="update_opening">Система открывает окно установки. Нажмите в нём «Обновить» и дождитесь завершения.</string>
+    <string name="update_browser">Скачать файл в браузере</string>
+    <string name="update_done">Ruttilat обновлён до последней версии</string>
+    <string name="update_done_about">Ваши проекты и настройки сохранились.</string>
+</resources>

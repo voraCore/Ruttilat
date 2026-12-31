@@ -1,0 +1,112 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <plurals name="recitations_count">
+        <item quantity="one">%1$s récitation</item>
+        <item quantity="many">%1$s récitations</item>
+        <item quantity="other">%1$s récitations</item>
+    </plurals>
+    <plurals name="sources_count">
+        <item quantity="one">%1$s source</item>
+        <item quantity="many">%1$s sources</item>
+        <item quantity="other">%1$s sources</item>
+    </plurals>
+    <plurals name="reciters_count">
+        <item quantity="one">%1$s récitateur</item>
+        <item quantity="many">%1$s récitateurs</item>
+        <item quantity="other">%1$s récitateurs</item>
+    </plurals>
+    <plurals name="surahs_count">
+        <item quantity="one">%1$s sourate</item>
+        <item quantity="many">%1$s sourates</item>
+        <item quantity="other">%1$s sourates</item>
+    </plurals>
+    <plurals name="verses_count">
+        <item quantity="one">%1$s verset</item>
+        <item quantity="many">%1$s versets</item>
+        <item quantity="other">%1$s versets</item>
+    </plurals>
+    <plurals name="translations_count">
+        <item quantity="one">%1$s traduction</item>
+        <item quantity="many">%1$s traductions</item>
+        <item quantity="other">%1$s traductions</item>
+    </plurals>
+    <plurals name="recordings_count">
+        <item quantity="one">%1$s enregistrement</item>
+        <item quantity="many">%1$s enregistrements</item>
+        <item quantity="other">%1$s enregistrements</item>
+    </plurals>
+    <plurals name="days_count">
+        <item quantity="one">%1$s jour</item>
+        <item quantity="many">%1$s jours</item>
+        <item quantity="other">%1$s jours</item>
+    </plurals>
+    <plurals name="day_unit" tools:ignore="ImpliedQuantity">
+        <item quantity="one">jour</item>
+        <item quantity="many">jours</item>
+        <item quantity="other">jours</item>
+    </plurals>
+    <plurals name="juz_count">
+        <item quantity="one">%1$s juz</item>
+        <item quantity="many">%1$s juz</item>
+        <item quantity="other">%1$s juz</item>
+    </plurals>
+    <plurals name="quarters_count">
+        <item quantity="one">%1$s quart</item>
+        <item quantity="many">%1$s quarts</item>
+        <item quantity="other">%1$s quarts</item>
+    </plurals>
+    <plurals name="streak_suffix">
+        <item quantity="one">" · %1$s jour d’affilée"</item>
+        <item quantity="many">" · %1$s jours d’affilée"</item>
+        <item quantity="other">" · %1$s jours d’affilée"</item>
+    </plurals>
+    <plurals name="khatma_late">
+        <item quantity="one">Votre khatma a %1$s jour de retard</item>
+        <item quantity="many">Votre khatma a %1$s jours de retard</item>
+        <item quantity="other">Votre khatma a %1$s jours de retard</item>
+    </plurals>
+    <plurals name="khatma_ahead">
+        <item quantity="one">Votre khatma a %1$s jour d’avance</item>
+        <item quantity="many">Votre khatma a %1$s jours d’avance</item>
+        <item quantity="other">Votre khatma a %1$s jours d’avance</item>
+    </plurals>
+    <plurals name="merge_missed">
+        <item quantity="one">Répartir %1$s lecture sur les jours restants</item>
+        <item quantity="many">Répartir %1$s lectures sur les jours restants</item>
+        <item quantity="other">Répartir %1$s lectures sur les jours restants</item>
+    </plurals>
+    <plurals name="merged_to_limit">
+        <item quantity="one">Vous avez réparti %1$s lecture : un quart des jours de la khatma, le maximum possible.</item>
+        <item quantity="many">Vous avez réparti %1$s lectures : un quart des jours de la khatma, le maximum possible.</item>
+        <item quantity="other">Vous avez réparti %1$s lectures : un quart des jours de la khatma, le maximum possible.</item>
+    </plurals>
+    <plurals name="still_late">
+        <item quantity="one">" Il reste %1$s jour de retard."</item>
+        <item quantity="many">" Il reste %1$s jours de retard."</item>
+        <item quantity="other">" Il reste %1$s jours de retard."</item>
+    </plurals>
+    <plurals name="readings_left">
+        <item quantity="one">Il reste %1$s lecture. Suite à partir de %2$s %3$s.</item>
+        <item quantity="many">Il reste %1$s lectures. Suite à partir de %2$s %3$s.</item>
+        <item quantity="other">Il reste %1$s lectures. Suite à partir de %2$s %3$s.</item>
+    </plurals>
+    <plurals name="running_downloads">
+        <item quantity="one">%1$s téléchargement en cours</item>
+        <item quantity="many">%1$s téléchargements en cours</item>
+        <item quantity="other">%1$s téléchargements en cours</item>
+    </plurals>
+    <plurals name="series_count">
+        <item quantity="one">%1$s série</item>
+        <item quantity="many">%1$s séries</item>
+        <item quantity="other">%1$s séries</item>
+    </plurals>
+    <plurals name="lessons_count">
+        <item quantity="one">%1$s leçon</item>
+        <item quantity="many">%1$s leçons</item>
+        <item quantity="other">%1$s leçons</item>
+    </plurals>
+    <plurals name="every_hours">
+        <item quantity="one">Toutes les %1$s heures</item>
+        <item quantity="many">Toutes les %1$s heures</item>
+        <item quantity="other">Toutes les %1$s heures</item>
+    </plurals>
+</resources>

@@ -1,0 +1,26 @@
+<resources>
+    <string name="update_found">Une version plus récente de Ruttilat est disponible</string>
+    <string name="update_size">%1$s Mo, et cette connexion a des données limitées.</string>
+    <string name="update_download">Télécharger et installer</string>
+    <string name="update_loading">Téléchargement de la nouvelle version</string>
+    <string name="update_progress">%1$s %% de %2$s Mo</string>
+    <string name="update_ready">La nouvelle version est prête</string>
+    <string name="update_keeps">La fenêtre d’installation reste visible jusqu’à la fin, puis appuyez sur « Ouvrir ». Vos projets et réglages restent tels quels.</string>
+    <string name="update_waits">Elle s’installe après la récitation, le montage ou l’export.</string>
+    <string name="update_refused">L’installation n’a pas abouti. Vous pouvez réessayer.</string>
+    <string name="update_install">Installer</string>
+    <string name="update_check">Vérifier la dernière version</string>
+    <string name="update_title">Mise à jour de Ruttilat</string>
+    <string name="update_version">%1$s · %2$s, %3$s</string>
+    <string name="update_installed">Installée sur votre appareil : %1$s</string>
+    <string name="update_looking">Vérification de la dernière version</string>
+    <string name="update_latest">Vous avez la dernière version</string>
+    <string name="update_again">Vérifier à nouveau</string>
+    <string name="update_unreachable">Vérification impossible</string>
+    <string name="update_unreachable_about">Vérifiez votre connexion Internet, puis réessayez.</string>
+    <string name="update_broken">Le téléchargement n’a pas abouti. Vérifiez votre connexion ; il reprendra où il s’est arrêté.</string>
+    <string name="update_opening">Le système ouvre sa fenêtre d’installation. Appuyez-y sur « Mettre à jour » et attendez la fin.</string>
+    <string name="update_browser">Télécharger le fichier dans le navigateur</string>
+    <string name="update_done">Ruttilat a été mise à jour vers la dernière version</string>
+    <string name="update_done_about">Vos projets et réglages sont restés tels quels.</string>
+</resources>

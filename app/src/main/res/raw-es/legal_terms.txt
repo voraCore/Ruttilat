@@ -1,0 +1,39 @@
+# Condiciones de uso
+@ 25 de diciembre de 2026
+
+- Ruttilat es de código abierto y todas sus funciones están disponibles para todos.
+- Conserve el texto del Corán, su vocalización y su atribución tal como llegaron de su fuente.
+- Publique solo imágenes y recitaciones que tenga derecho a publicar.
+- Revise el video antes de compartirlo. Usted es responsable de lo que publica.
+
+## Aceptación de las condiciones
+Al usar Ruttilat acepta estas condiciones en la medida en que lo permita la ley de su país. Si no las acepta, desinstale la aplicación.
+
+## Qué ofrece Ruttilat
+Un Mushaf en las riwayat de Hafs y Warsh, una jatma con lectura diaria, un reproductor de recitaciones de muchos editores, un modo de televisión y un estudio que crea videos de aleyas del Corán en el dispositivo. Lo que ha descargado funciona sin conexión. El resto necesita internet.
+
+## El texto del Corán y la exactitud del contenido
+Ruttilat muestra el texto, su escritura, el tafsir y las traducciones tal como los publican las fuentes citadas en la página «Fuentes y contenido». No modifique las aleyas ni presente una redacción suya como texto del Corán.
+Ruttilat sigue las palabras y las aleyas con tiempos publicados por el propietario de la grabación o por una parte documentada, y no inventa tiempos que falten. El texto de una riwaya nunca se une a la grabación de otra. Puede haber errores en la fuente: revise el texto, el sonido y los tiempos antes de publicar, y avísenos de lo que encuentre.
+
+## Disponibilidad de las fuentes
+Los editores son independientes de Ruttilat y pueden cambiar o retirar su contenido. Ruttilat busca la nueva dirección, muestra la última lista correcta cuando hay un corte, y puede continuar la misma recitación del mismo recitador desde otro editor avisándole de ello. Esto no garantiza que cada grabación siga disponible.
+
+## Derechos sobre recitaciones, fuentes tipográficas y archivos multimedia
+Las recitaciones, las traducciones, los tafsir y las fuentes tipográficas siguen siendo de sus propietarios y están sujetos a sus condiciones. Poder escuchar o descargar en Ruttilat no le da derecho a volver a publicar una grabación ni a venderla.
+Usted es responsable de las imágenes y videos que añade, de las recitaciones que publica y de obtener el permiso de sus propietarios. No use Ruttilat para distorsionar el Corán ni para atribuir palabras a quien no las dijo.
+
+## Licencia del código
+El código de Ruttilat está disponible bajo la licencia BSD 2-Clause: puede usarlo, modificarlo y distribuirlo conservando el aviso de derechos y el texto de la licencia. La licencia no abarca el Corán, las recitaciones, las fuentes tipográficas ni el nombre y el logotipo de Ruttilat.
+
+## Sus proyectos y archivos
+Los proyectos se guardan solo en su dispositivo y no podemos recuperar un proyecto borrado. Exporte una copia del archivo del proyecto y conserve sus archivos multimedia originales, porque el archivo del proyecto remite a ellos y no los contiene. La exportación necesita espacio suficiente y un dispositivo compatible con la resolución elegida.
+
+## Apoyo económico
+La contribución es opcional y no desbloquea funciones. El pago, la cancelación y el reembolso se rigen por las condiciones de la plataforma que elija.
+
+## Exención de responsabilidad
+Ruttilat se ofrece tal cual, sin garantía de que esté libre de errores ni de que funcione en todos los dispositivos. No respondemos de los daños derivados de su uso, en la medida en que lo permita la ley. Estas condiciones no reducen ningún derecho que proteja la ley de su país.
+
+## Cambios y contacto
+Las condiciones pueden cambiar con las versiones, y la fecha de la última actualización aparece en la parte superior. Para consultas, escriba a ah.hayani.bus@gmail.com o en la comunidad de Ruttilat en Discord.

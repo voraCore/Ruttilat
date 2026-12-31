@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Ruttilat.Base" parent="Theme.Ruttilat.Platform">
+        <item name="android:windowLightNavigationBar">@bool/ruttilat_light_navigation</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

@@ -1,0 +1,946 @@
+version: 2
+
+@ stages shore
+ar: *مراحل الإنسان*
+
+*الدنيا:* من ٦٠ إلى ٧٠ سنة، والله أعلم
+*البرزخ:* إلى يوم يُبعثون
+*يوم القيامة:* خمسون ألف سنة
+*دار الآخرة:* إلى ما لا نهاية
+
+راجع حساباتك ورتّب أولوياتك
+en: *The stages of a person*
+
+*This world:* 60 to 70 years, and Allah knows best
+*The barzakh:* until the day they are raised
+*The Day of Judgement:* fifty thousand years
+*The Hereafter:* without end
+
+Take account of yourself and set your priorities in order
+fr: *Les étapes de l’être humain*
+
+*Ce monde :* 60 à 70 ans, et Allah sait mieux
+*Le barzakh :* jusqu’au jour de la résurrection
+*Le Jour dernier :* cinquante mille ans
+*L’au-delà :* sans fin
+
+Faites vos comptes et remettez vos priorités en ordre
+es: *Las etapas del ser humano*
+
+*Este mundo:* de 60 a 70 años, y Allah sabe más
+*El barzaj:* hasta el día de la resurrección
+*El Día del Juicio:* cincuenta mil años
+*La otra vida:* sin fin
+
+Haga cuentas y ordene sus prioridades
+ru: *Этапы человека*
+
+*Этот мир:* 60–70 лет, а Аллах знает лучше
+*Барзах:* до дня воскрешения
+*Судный день:* пятьдесят тысяч лет
+*Вечная жизнь:* без конца
+
+Проверьте свои счета и расставьте главное по местам
+note.ar: الترمذي ٣٥٥٠ · المؤمنون ١٠٠ · المعارج ٤
+note.en: At-Tirmidhi 3550 · Al-Mu’minun 100 · Al-Ma’arij 4
+note.fr: At-Tirmidhi 3550 · Al-Mu’minun 100 · Al-Ma’arij 4
+note.es: At-Tirmidhi 3550 · Al-Mu’minun 100 · Al-Ma’arich 4
+note.ru: Ат-Тирмизи 3550 · Аль-Муминун 100 · Аль-Мааридж 4
+
+@ solitude forest
+ar: الذنب الذي تفعله في خلوتك وتتلذّذ به
+ستُسأل عنه في خلوة أخرى، هي *خلوة القبر*
+
+هنا لذّة عابرة مدّتها خمس دقائق
+وهناك حساب طويل
+en: The sin you enjoy when you are alone
+you will answer for in another solitude, *the solitude of the grave*
+
+Here, a passing pleasure of five minutes
+There, a long account
+fr: Le péché que vous savourez dans la solitude,
+vous en répondrez dans une autre solitude, *celle de la tombe*
+
+Ici, un plaisir passager de cinq minutes
+Là-bas, un long compte à rendre
+es: Del pecado que disfruta a solas
+responderá en otra soledad, *la soledad de la tumba*
+
+Aquí, un placer pasajero de cinco minutos
+Allí, una larga rendición de cuentas
+ru: За грех, которым вы наслаждаетесь наедине с собой,
+вы ответите в другом уединении — *в уединении могилы*
+
+Здесь — мимолётное удовольствие на пять минут
+Там — долгий отчёт
+
+@ intention sea
+ar: وإن حاربوك بالخبث، فحاربهم بالنيّة
+en: If they fight you with malice, meet them with a good intention
+fr: S’ils vous combattent par la malveillance, répondez par une bonne intention
+es: Si lo combaten con malicia, respóndales con buena intención
+ru: Если против вас идут со злом, отвечайте добрым намерением
+verse: 8:70:9-16 | إِن يَعۡلَمِ ٱللَّهُ فِي قُلُوبِكُمۡ خَيۡرࣰا يُؤۡتِكُمۡ خَيۡرࣰا
+
+@ mercy lake
+ar: مهما كثرت ذنوبك، *فلا تيأس*
+en: However many your sins are, *do not despair*
+fr: Aussi nombreux que soient vos péchés, *ne désespérez pas*
+es: Por muchos que sean sus pecados, *no desespere*
+ru: Сколько бы ни было у вас грехов, *не отчаивайтесь*
+verse: 39:53:7-16 | لَا تَقۡنَطُواْ مِن رَّحۡمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغۡفِرُ ٱلذُّنُوبَ جَمِيعًاۚ
+
+@ heart stars
+ar: إذا ضاق *صدرك*، فاذكر الله
+en: When your *heart* feels tight, remember Allah
+fr: Quand votre *cœur* se serre, évoquez Allah
+es: Cuando sienta el *corazón* oprimido, recuerde a Allah
+ru: Когда на *сердце* тяжело, поминайте Аллаха
+verse: 13:28:7-11 | أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ
+
+@ hardship rain
+ar: إذا اشتدّ عليك *الأمر*، فتذكّر
+en: When things grow *hard*, remember
+fr: Quand tout devient *difficile*, souvenez-vous
+es: Cuando todo se vuelva *difícil*, recuerde
+ru: Когда станет *трудно*, вспомните
+verse: 94:5-6 | فَإِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرًا ٥ إِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرࣰا ٦
+
+@ trust sea
+ar: خذ بالأسباب، واترك *همّ الرزق*
+en: Do what is in your hands, and leave the *worry over provision*
+fr: Faites ce qui dépend de vous, et laissez *l’inquiétude pour la subsistance*
+es: Haga lo que está en sus manos y deje la *preocupación por el sustento*
+ru: Делайте то, что от вас зависит, и оставьте *тревогу о пропитании*
+verse: 65:3:6-11 | وَمَن يَتَوَكَّلۡ عَلَى ٱللَّهِ فَهُوَ حَسۡبُهُۥٓۚ
+
+@ near stars
+ar: لا تظنّ أن *دعاءك* لا يُسمع
+en: Do not think your *supplication* goes unheard
+fr: Ne croyez pas que votre *invocation* reste sans être entendue
+es: No piense que su *súplica* no se escucha
+ru: Не думайте, что вашу *мольбу* не слышат
+verse: 2:186:1-11 | وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌۖ أُجِيبُ دَعۡوَةَ ٱلدَّاعِ إِذَا دَعَانِۖ
+
+@ patience forest
+ar: إن لم يرَ الناس *صبرك*، فالله يعلمه
+en: If people do not see your *patience*, Allah knows it
+fr: Si les gens ne voient pas votre *patience*, Allah la connaît
+es: Si la gente no ve su *paciencia*, Allah la conoce
+ru: Если люди не видят вашего *терпения*, Аллах о нём знает
+verse: 39:10:16-21 | إِنَّمَا يُوَفَّى ٱلصَّٰبِرُونَ أَجۡرَهُم بِغَيۡرِ حِسَابࣲ
+
+@ seen rain
+ar: حين تغلق بابك ولا يراك *أحد*
+en: When you close your door and *no one* sees you
+fr: Quand vous fermez votre porte et que *personne* ne vous voit
+es: Cuando cierra la puerta y *nadie* lo ve
+ru: Когда вы закрываете дверь и вас *никто* не видит
+verse: 96:14 | أَلَمۡ يَعۡلَم بِأَنَّ ٱللَّهَ يَرَىٰ
+
+@ pause lake
+ar: توقّف لحظة واسأل *نفسك*
+en: Stop for a moment and ask *yourself*
+fr: Arrêtez-vous un instant et interrogez *votre âme*
+es: Deténgase un momento y pregúntese *a sí mismo*
+ru: Остановитесь на мгновение и спросите *себя*
+verse: 82:6 | يَٰٓأَيُّهَا ٱلۡإِنسَٰنُ مَا غَرَّكَ بِرَبِّكَ ٱلۡكَرِيمِ
+
+@ lasting shore
+ar: ما تتعلّق به من الدنيا *لن يبقى*
+en: What you cling to in this world *will not last*
+fr: Ce à quoi vous vous attachez ici-bas *ne restera pas*
+es: Aquello a lo que se aferra en este mundo *no quedará*
+ru: То, к чему вы привязаны в этом мире, *не останется*
+verse: 55:26-27 | كُلُّ مَنۡ عَلَيۡهَا فَانࣲ ٢٦ وَيَبۡقَىٰ وَجۡهُ رَبِّكَ ذُو ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ ٢٧
+
+@ companion stars
+ar: يقول: جلست أحفظ سورة *المطففين* أكثر من ثلاث ساعات، ولمّا اشتكيت ذلك قال لي أحدهم:
+
+*يا سعدك، تجلس مع القرآن أكثر منّا!*
+en: Someone said: I spent more than three hours memorising Surah *Al-Mutaffifin*, and when I complained of it a person told me:
+
+*How fortunate you are! You sit with the Quran longer than we do.*
+fr: Quelqu’un raconte : j’ai passé plus de trois heures à mémoriser la sourate *Al-Mutaffifin*. Quand je m’en suis plaint, on m’a dit :
+
+*Quelle chance ! Vous restez avec le Coran plus longtemps que nous.*
+es: Alguien cuenta: pasé más de tres horas memorizando la sura *Al-Mutaffifin*. Cuando me quejé de ello, me dijeron:
+
+*¡Qué dicha la suya! Pasa con el Corán más tiempo que nosotros.*
+ru: Один человек рассказывал: я больше трёх часов учил суру *«Аль-Мутаффифин»*. Когда я пожаловался на это, мне сказали:
+
+*Как вам повезло! Вы проводите с Кораном больше времени, чем мы.*
+
+@ written-for-you forest
+ar: إذا كانت الثمرة التي أكلتها كُتبت لك منذ اللحظة التي زرعتَ بذرتها
+فما الذي يجعلك تظن أن ما كُتب لك
+
+*لن يجد طريقه إليك؟*
+en: If the fruit you ate was written for you from the moment you planted its seed
+what makes you think that what is written for you
+
+*will not find its way to you?*
+fr: Si le fruit que vous avez mangé vous était écrit dès l’instant où vous en avez semé la graine
+qu’est-ce qui vous fait croire que ce qui vous est écrit
+
+*ne trouvera pas son chemin jusqu’à vous ?*
+es: Si el fruto que comió estaba escrito para usted desde que sembró su semilla
+¿qué le hace pensar que lo que está escrito para usted
+
+*no encontrará el camino hasta usted?*
+ru: Если плод, который вы съели, был предписан вам с той минуты, когда вы посадили его семя
+почему вы думаете, что предписанное вам
+
+*не найдёт к вам дорогу?*
+
+@ hidden-help shore
+ar: قد يرى الإنسان الطريق واضحًا ثم لا يبلغه
+لأن السير إلى المقاصد ليس بالقوة وحدها
+
+*بل بمعونة خفية من الله*
+en: A person may see the road clearly and still not reach its end
+for one does not arrive by strength alone
+
+*but by a hidden help from Allah*
+fr: On peut voir clairement le chemin et ne pas arriver au bout
+car on n’atteint pas son but par la seule force
+
+*mais par une aide cachée d’Allah*
+es: Uno puede ver claro el camino y no llegar a su final
+porque a la meta no se llega solo con la fuerza
+
+*sino con una ayuda oculta de Allah*
+ru: Человек может ясно видеть путь и всё же не дойти
+ведь к цели приходят не одной лишь силой
+
+*а скрытой помощью Аллаха*
+
+@ earlier-ways forest
+ar: *قال الرسول ﷺ*
+
+«لتتبعُنّ سَنن من قبلكم شبرًا بشبر وذراعًا بذراع، حتى لو سلكوا جُحر ضبّ لسلكتموه»
+قلنا: يا رسول الله، اليهود والنصارى؟
+قال: «فمن؟»
+en: *The Messenger ﷺ said*
+
+“You will follow the ways of those before you, span by span and cubit by cubit, so that if they entered a lizard’s burrow you would enter it.”
+We said: Messenger of Allah, the Jews and the Christians?
+He said: “Who else?”
+fr: *Le Messager ﷺ a dit*
+
+« Vous suivrez les voies de ceux qui vous ont précédés, empan par empan et coudée par coudée ; s’ils entraient dans le trou d’un lézard, vous y entreriez. »
+Nous avons dit : Messager d’Allah, les juifs et les chrétiens ?
+Il a dit : « Qui d’autre ? »
+es: *El Mensajero ﷺ dijo*
+
+«Seguirán los caminos de quienes los precedieron, palmo a palmo y codo a codo; si ellos entraran en la madriguera de un lagarto, ustedes entrarían en ella».
+Dijimos: Mensajero de Allah, ¿los judíos y los cristianos?
+Dijo: «¿Quién si no?»
+ru: *Посланник ﷺ сказал*
+
+«Вы будете следовать путями тех, кто был до вас, пядь за пядью и локоть за локтем, и даже если бы они вошли в нору ящерицы, вы вошли бы за ними».
+Мы сказали: Посланник Аллаха, это иудеи и христиане?
+Он сказал: «А кто же ещё?»
+note.ar: البخاري ٣٤٥٦ · مسلم ٢٦٦٩
+note.en: Al-Bukhari 3456 · Muslim 2669
+note.fr: Al-Bukhari 3456 · Muslim 2669
+note.es: Al-Bujari 3456 · Muslim 2669
+note.ru: Аль-Бухари 3456 · Муслим 2669
+
+@ my-lord-is-with-me rain
+ar: ﴿كَلَّآۖ إِنَّ مَعِيَ رَبِّي﴾
+
+قلها لكل خواطر *التشاؤم والتعب والشتات* في داخلك
+وواجه بها كل أصوات الخوف والقلق حولك
+en: ﴿كَلَّآۖ إِنَّ مَعِيَ رَبِّي﴾
+
+“No! My Lord is with me.”
+Say it to every thought of *gloom, weariness and confusion* within you
+and answer with it every voice of fear and worry around you
+fr: ﴿كَلَّآۖ إِنَّ مَعِيَ رَبِّي﴾
+
+« Non ! Mon Seigneur est avec moi. »
+Dites-le à chaque pensée de *pessimisme, de fatigue et de confusion* en vous
+et opposez-le à toutes les voix de peur et d’angoisse autour de vous
+es: ﴿كَلَّآۖ إِنَّ مَعِيَ رَبِّي﴾
+
+«¡No! Mi Señor está conmigo».
+Dígalo a cada pensamiento de *pesimismo, cansancio y confusión* que lleve dentro
+y respóndales con ello a las voces del miedo y la inquietud a su alrededor
+ru: ﴿كَلَّآۖ إِنَّ مَعِيَ رَبِّي﴾
+
+«Нет! Со мной мой Господь».
+Говорите это каждой мысли об *унынии, усталости и смятении* внутри вас
+и отвечайте этим всем голосам страха и тревоги вокруг
+note.ar: الشعراء ٦٢
+note.en: Ash-Shuara 62
+note.fr: Ash-Shuara 62
+note.es: Ash-Shuara 62
+note.ru: Аш-Шуара 62
+
+@ funerals-postponed forest
+ar: استقيموا
+
+*ما نحن إلا جنائز مؤجّلة*
+en: Stay upright and steadfast
+
+*we are only funerals that have been put off*
+fr: Tenez-vous sur la voie droite
+
+*nous ne sommes que des funérailles remises à plus tard*
+es: Manténganse rectos
+
+*no somos más que funerales aplazados*
+ru: Держитесь прямого пути
+
+*мы лишь отложенные похороны*
+
+@ not-envious lake
+ar: *أفلا تغار؟*
+
+أن يسبقوك إلى الله
+وأنت ما زلت تحبو وراء شهواتك؟
+en: *Does it not stir you?*
+
+That they go before you to Allah
+while you still crawl after your desires?
+fr: *N’en êtes-vous pas jaloux ?*
+
+Qu’ils vous devancent vers Allah
+pendant que vous rampez encore derrière vos désirs ?
+es: *¿No le da envidia sana?*
+
+Que lleguen a Allah antes que usted
+mientras usted aún gatea tras sus deseos
+ru: *Неужели вас это не задевает?*
+
+Что другие опережают вас на пути к Аллаху
+а вы всё ещё ползёте за своими страстями?
+
+@ accepted-today sea
+ar: اليوم يُقبل منك
+﴿مِثۡقَالَ ذَرَّةٍ﴾
+
+وغدًا لن يُقبل منك
+﴿مِّلۡءُ ٱلۡأَرۡضِ ذَهَبࣰا﴾
+en: Today even an atom’s weight is accepted from you
+﴿مِثۡقَالَ ذَرَّةٍ﴾
+
+Tomorrow the earth’s fill of gold will not be
+﴿مِّلۡءُ ٱلۡأَرۡضِ ذَهَبࣰا﴾
+fr: Aujourd’hui, même le poids d’un atome est accepté de vous
+﴿مِثۡقَالَ ذَرَّةٍ﴾
+
+Demain, la terre remplie d’or ne le sera pas
+﴿مِّلۡءُ ٱلۡأَرۡضِ ذَهَبࣰا﴾
+es: Hoy se le acepta hasta el peso de un átomo
+﴿مِثۡقَالَ ذَرَّةٍ﴾
+
+Mañana no se le aceptará la tierra llena de oro
+﴿مِّلۡءُ ٱلۡأَرۡضِ ذَهَبࣰا﴾
+ru: Сегодня от вас принимается даже вес пылинки
+﴿مِثۡقَالَ ذَرَّةٍ﴾
+
+А завтра не примут и золота размером с землю
+﴿مِّلۡءُ ٱلۡأَرۡضِ ذَهَبࣰا﴾
+note.ar: الزلزلة ٧ · آل عمران ٩١
+note.en: Az-Zalzalah 7 · Ali Imran 91
+note.fr: Az-Zalzala 7 · Ali Imran 91
+note.es: Az-Zalzala 7 · Ali Imran 91
+note.ru: Аз-Зальзаля 7 · Аль Имран 91
+
+@ shortest-sermon rain
+ar: أقصر *موعظة*
+en: The shortest *sermon*: wherever you are, death will reach you
+fr: Le *sermon* le plus court : où que vous soyez, la mort vous atteindra
+es: El *sermón* más breve: dondequiera que estén, la muerte los alcanzará
+ru: Самая короткая *проповедь*: где бы вы ни были, смерть настигнет вас
+verse: 4:78:1-4 | أَيۡنَمَا تَكُونُواْ يُدۡرِككُّمُ ٱلۡمَوۡتُ
+
+@ an-hour-on-the-phone stars
+ar: *بينما أنت جالس على الهاتف منذ أكثر من ساعة*
+
+أحدهم ممسك بمصحفه، يحفظ الصفحة والصفحتين والثلاث، وما زال يحفظ إلى هذه اللحظة، حالمًا بختمة لكتاب الله
+
+انهض وابدأ
+*الحُلم ليس ببعيد*
+en: *While you have been on your phone for more than an hour*
+
+someone is holding a Mushaf, memorising a page, then two, then three, and is still at it now, dreaming of completing the Book of Allah
+
+Get up and begin
+*the dream is not far away*
+fr: *Pendant que vous êtes sur votre téléphone depuis plus d’une heure*
+
+quelqu’un tient son Mushaf, mémorise une page, puis deux, puis trois, et continue encore maintenant, en rêvant d’achever le Livre d’Allah
+
+Levez-vous et commencez
+*le rêve n’est pas loin*
+es: *Mientras usted lleva más de una hora con el teléfono*
+
+alguien sostiene su Mushaf, memoriza una página, luego dos, luego tres, y sigue en este momento, soñando con completar el Libro de Allah
+
+Levántese y empiece
+*el sueño no está lejos*
+ru: *Пока вы уже больше часа сидите в телефоне*
+
+кто-то держит в руках Мусхаф, учит страницу, вторую, третью и продолжает в эту самую минуту, мечтая завершить Книгу Аллаха
+
+Встаньте и начните
+*мечта не так далека*
+
+@ set-out-early rain
+ar: *قال رسول الله ﷺ*
+
+«من خاف أدلج، ومن أدلج بلغ المنزل
+ألا إن سلعة الله غالية
+ألا إن سلعة الله الجنة»
+
+*أدلج:* سار من أول الليل
+en: *The Messenger of Allah ﷺ said*
+
+“Whoever fears sets out early in the night, and whoever sets out early reaches the destination.
+The goods of Allah are precious.
+The goods of Allah are Paradise.”
+fr: *Le Messager d’Allah ﷺ a dit*
+
+« Qui craint part dès le début de la nuit, et qui part tôt arrive à destination.
+La marchandise d’Allah est précieuse.
+La marchandise d’Allah, c’est le Paradis. »
+es: *El Mensajero de Allah ﷺ dijo*
+
+«Quien teme parte al comienzo de la noche, y quien parte temprano llega a su destino.
+La mercancía de Allah es valiosa.
+La mercancía de Allah es el Paraíso».
+ru: *Посланник Аллаха ﷺ сказал*
+
+«Кто боится, тот отправляется в путь в начале ночи, а кто вышел рано, тот достигнет цели.
+Товар Аллаха дорог.
+Товар Аллаха — это Рай».
+note.ar: الترمذي ٢٤٥٠
+note.en: At-Tirmidhi 2450
+note.fr: At-Tirmidhi 2450
+note.es: At-Tirmidhi 2450
+note.ru: Ат-Тирмизи 2450
+
+@ remembrance lake
+ar: ﴿وَذَكِّرۡ فَإِنَّ ٱلذِّكۡرَىٰ تَنفَعُ ٱلۡمُؤۡمِنِينَ﴾
+
+سبحان الله
+الحمد لله
+لا إله إلا الله
+الله أكبر
+لا حول ولا قوة إلا بالله
+en: ﴿وَذَكِّرۡ فَإِنَّ ٱلذِّكۡرَىٰ تَنفَعُ ٱلۡمُؤۡمِنِينَ﴾
+
+Subhan Allah
+Alhamdulillah
+La ilaha illa Allah
+Allahu akbar
+La hawla wa la quwwata illa billah
+fr: ﴿وَذَكِّرۡ فَإِنَّ ٱلذِّكۡرَىٰ تَنفَعُ ٱلۡمُؤۡمِنِينَ﴾
+
+Subhan Allah
+Alhamdulillah
+La ilaha illa Allah
+Allahu akbar
+La hawla wa la quwwata illa billah
+es: ﴿وَذَكِّرۡ فَإِنَّ ٱلذِّكۡرَىٰ تَنفَعُ ٱلۡمُؤۡمِنِينَ﴾
+
+Subhan Allah
+Alhamdulillah
+La ilaha illa Allah
+Allahu akbar
+La hawla wa la quwwata illa billah
+ru: ﴿وَذَكِّرۡ فَإِنَّ ٱلذِّكۡرَىٰ تَنفَعُ ٱلۡمُؤۡمِنِينَ﴾
+
+Субхан Аллах
+Альхамдулиллях
+Ля иляха илля Ллах
+Аллаху акбар
+Ля хауля ва ля куввата илля биллях
+note.ar: الذاريات ٥٥
+note.en: Adh-Dhariyat 55
+note.fr: Adh-Dhariyat 55
+note.es: Adh-Dhariyat 55
+note.ru: Аз-Зарият 55
+
+@ working-for-another shore
+ar: سُئل أحد المشايخ عن المرء كثير الطاعات لكنه يغتاب، فقال:
+
+*لعل الله سخّره ليعمل لغيره*
+
+إجابة تطلب منك التأمل والفهم والحذر
+en: A scholar was asked about one who worships much but speaks ill of people behind their backs. He said:
+
+*Perhaps Allah has set him to work for someone else*
+
+An answer to ponder, to understand and to beware of
+fr: On interrogea un savant sur celui qui multiplie les bonnes œuvres mais médit des gens. Il répondit :
+
+*Peut-être qu’Allah le fait travailler pour un autre*
+
+Une réponse à méditer, à comprendre et à craindre
+es: Preguntaron a un sabio por quien hace muchas obras buenas pero habla mal de la gente a sus espaldas. Dijo:
+
+*Quizá Allah lo ha puesto a trabajar para otro*
+
+Una respuesta para meditar, comprender y temer
+ru: Одного учёного спросили о человеке, который много поклоняется, но злословит за спиной. Он сказал:
+
+*Возможно, Аллах заставил его трудиться для другого*
+
+Над этим ответом стоит задуматься, понять его и остеречься
+
+@ ramadan-is-near stars before=9/1
+ar: مع اقتراب شهر *رمضان* ينقسم الناس إلى قسمين
+
+فئة تنتظر ختم ٣٠ جزءًا من القرآن
+وفئة تنتظر متابعة ٣٠ حلقة من المسلسلات
+
+فاختر في أي فئة تكون
+en: As *Ramadan* draws near, people are of two kinds
+
+Some look forward to completing the 30 parts of the Quran
+Others look forward to 30 episodes of a series
+
+Choose which of them you will be
+fr: À l’approche du *Ramadan*, les gens se partagent en deux groupes
+
+Les uns attendent d’achever les 30 parties du Coran
+Les autres attendent les 30 épisodes d’une série
+
+Choisissez le vôtre
+es: Al acercarse *Ramadán*, la gente se divide en dos grupos
+
+Unos esperan completar las 30 partes del Corán
+Otros esperan los 30 episodios de una serie
+
+Elija en cuál estará
+ru: С приближением *Рамадана* люди делятся на две группы
+
+Одни ждут, чтобы прочитать все 30 частей Корана
+Другие ждут 30 серий телесериала
+
+Выберите, с кем будете вы
+verse: 5:100 | قُل لَّا يَسۡتَوِي ٱلۡخَبِيثُ وَٱلطَّيِّبُ وَلَوۡ أَعۡجَبَكَ كَثۡرَةُ ٱلۡخَبِيثِۚ فَٱتَّقُواْ ٱللَّهَ يَٰٓأُوْلِي ٱلۡأَلۡبَٰبِ لَعَلَّكُمۡ تُفۡلِحُونَ
+
+@ the-journey-begins forest
+ar: ثم يهيلون علينا التراب ويمضون، وتبدأ الرحلة
+إما إلى الجنة، وإما إلى النار
+
+*الدنيا ليست إلا دابة العبور نحو الآخرة*
+*فاختر دابتك*
+en: Then they pour the earth over us and leave, and the journey begins
+either to Paradise or to the Fire
+
+*This world is only the mount that carries you to the Hereafter*
+*so choose your mount*
+fr: Puis ils nous recouvrent de terre et s’en vont, et le voyage commence
+vers le Paradis ou vers le Feu
+
+*Ce monde n’est que la monture qui mène à l’au-delà*
+*choisissez la vôtre*
+es: Después nos cubren de tierra y se van, y comienza el viaje
+hacia el Paraíso o hacia el Fuego
+
+*Este mundo es solo la montura que lleva a la otra vida*
+*elija la suya*
+ru: Потом нас засыплют землёй и уйдут, и начнётся путь
+либо в Рай, либо в Огонь
+
+*Этот мир — лишь то, на чём добираются до вечной жизни*
+*выбирайте, на чём поедете*
+
+@ how-it-will-end forest
+ar: ما دُمت حيًّا فلا تأمن على نفسك الفتنة
+ولا تَعِب أحدًا بمعصية، ولا تتعجب من ذنب فعله غيرك، ولا تستكثر طاعتك
+
+*فما تدري بماذا يُختم لك*
+en: As long as you live, do not feel safe from temptation
+do not shame anyone for a sin, do not marvel at what another has done, and do not think your worship is much
+
+*for you do not know how your life will be sealed*
+fr: Tant que vous vivez, ne vous croyez pas à l’abri de la tentation
+ne reprochez à personne son péché, ne vous étonnez pas de celui d’autrui, et ne trouvez pas vos œuvres nombreuses
+
+*car vous ne savez pas comment s’achèvera votre vie*
+es: Mientras viva, no se crea a salvo de la tentación
+no avergüence a nadie por un pecado, no se asombre del que otro cometió ni considere abundantes sus obras
+
+*pues no sabe cómo se sellará su vida*
+ru: Пока вы живы, не считайте себя защищённым от искушения
+не стыдите никого грехом, не удивляйтесь чужому проступку и не считайте, что поклоняетесь много
+
+*ведь вы не знаете, чем завершится ваша жизнь*
+
+@ before-the-one-who-gives lake
+ar: من جميل ما قرأت عن *العجلة في الصلاة*
+
+ما الحاجة التي ستفوتك
+وأنت أمام *قاضي الحاجات؟*
+en: One of the finest things I have read about *hurrying in prayer*
+
+What need could you miss
+while you stand before *the One who fulfils all needs?*
+fr: L’une des plus belles choses que j’ai lues sur *la hâte dans la prière*
+
+Quel besoin pourriez-vous manquer
+quand vous êtes devant *Celui qui comble tous les besoins ?*
+es: De lo más bello que he leído sobre *la prisa en la oración*
+
+¿Qué necesidad puede perder
+estando ante *Quien atiende todas las necesidades?*
+ru: Одно из лучших, что я читал о *спешке в молитве*
+
+Какое дело вы упустите
+стоя перед *Тем, кто решает все дела?*
+
+@ unseen-prayer stars
+ar: *قال الرسول ﷺ*
+
+«ما من عبد مسلم يدعو لأخيه بظهر الغيب إلا قال الملَك: ولك بمثل»
+
+اللهم اغفر لنا ولوالدينا وللمؤمنين والمؤمنات والمسلمين والمسلمات الأحياء منهم والأموات
+en: *The Messenger ﷺ said*
+
+“No Muslim prays for his brother in his absence but the angel says: And the same for you.”
+
+O Allah, forgive us, our parents, and the believing and the Muslim men and women, the living among them and the dead
+fr: *Le Messager ﷺ a dit*
+
+« Aucun musulman n’invoque pour son frère en son absence sans que l’ange dise : Et la même chose pour toi. »
+
+Ô Allah, pardonne-nous, ainsi qu’à nos parents, aux croyants et aux croyantes, aux musulmans et aux musulmanes, vivants et morts
+es: *El Mensajero ﷺ dijo*
+
+«Ningún musulmán suplica por su hermano ausente sin que el ángel diga: Y lo mismo para ti».
+
+Oh Allah, perdónanos a nosotros y a nuestros padres, a los creyentes y las creyentes, a los musulmanes y las musulmanas, vivos y muertos
+ru: *Посланник ﷺ сказал*
+
+«Когда мусульманин молится за своего брата в его отсутствие, ангел непременно говорит: И тебе того же».
+
+О Аллах, прости нас и наших родителей, верующих мужчин и женщин, мусульман и мусульманок, живых и умерших
+note.ar: مسلم ٢٧٣٢
+note.en: Muslim 2732
+note.fr: Muslim 2732
+note.es: Muslim 2732
+note.ru: Муслим 2732
+
+@ when-he-loves-you sea
+ar: *سُئل أحد الصالحين*
+ماذا يفعل الله بعبده إذا أحبّه؟
+قال: يُلهمه الاستغفار عند التقصير
+
+أستغفر الله الذي لا إله إلا هو الحي القيوم وأتوب إليه
+en: *A righteous man was asked*
+What does Allah do with His servant when He loves him?
+He said: He inspires him to seek forgiveness when he falls short
+
+I ask forgiveness of Allah, there is no god but Him, the Living, the Sustainer, and I turn to Him in repentance
+fr: *On demanda à un homme pieux*
+Que fait Allah de Son serviteur quand Il l’aime ?
+Il répondit : Il lui inspire de demander pardon quand il manque à son devoir
+
+Je demande pardon à Allah, nulle divinité que Lui, le Vivant, Celui qui subsiste par Lui-même, et je me repens à Lui
+es: *Preguntaron a un hombre piadoso*
+¿Qué hace Allah con Su siervo cuando lo ama?
+Dijo: le inspira pedir perdón cuando se queda corto
+
+Pido perdón a Allah, no hay más dios que Él, el Viviente, el Sustentador, y a Él me vuelvo arrepentido
+ru: *Одного праведника спросили*
+Что делает Аллах со Своим рабом, когда любит его?
+Он сказал: внушает ему просить прощения, когда тот оплошал
+
+Прошу прощения у Аллаха, нет божества, кроме Него, Живого, Вседержителя, и каюсь перед Ним
+
+@ loving-the-quran lake
+ar: *قال سفيان بن عيينة*
+من أحبّ القرآن فقد أحبّ الله
+
+ملازمة تلاوة القرآن من عمل السلف
+قيل لنافع: ما كان يصنع ابن عمر في منزله؟
+قال: لا تطيقونه
+
+*الوضوء لكل صلاة، والمصحف فيما بينهما*
+en: *Sufyan ibn Uyaynah said*
+Whoever loves the Quran loves Allah
+
+Keeping to its recitation was the way of the early Muslims
+Nafi was asked: what did Ibn Umar do at home?
+He said: you could not bear it
+
+*Ablution for every prayer, and the Mushaf in between*
+fr: *Sufyan ibn Uyaynah a dit*
+Qui aime le Coran aime Allah
+
+S’attacher à sa récitation était l’habitude des premiers musulmans
+On demanda à Nafi : que faisait Ibn Umar chez lui ?
+Il dit : vous ne le supporteriez pas
+
+*Les ablutions pour chaque prière, et le Mushaf entre elles*
+es: *Sufyan ibn Uyaynah dijo*
+Quien ama el Corán ama a Allah
+
+Perseverar en su recitación era la costumbre de los primeros musulmanes
+Preguntaron a Nafi: ¿qué hacía Ibn Umar en su casa?
+Dijo: ustedes no podrían con ello
+
+*La ablución para cada oración, y el Mushaf entre una y otra*
+ru: *Суфьян ибн Уяйна сказал*
+Кто любит Коран, тот любит Аллаха
+
+Постоянно читать Коран было обычаем первых мусульман
+Нафи спросили: что делал Ибн Умар у себя дома?
+Он сказал: вам это не под силу
+
+*Омовение перед каждой молитвой, а между ними — Мусхаф*
+note.ar: حلية الأولياء · سير أعلام النبلاء
+note.en: Hilyat al-Awliya · Siyar A‘lam an-Nubala
+note.fr: Hilyat al-Awliya · Siyar A‘lam an-Nubala
+note.es: Hilyat al-Awliya · Siyar A‘lam an-Nubala
+note.ru: «Хильят аль-аулия» · «Сияр алям ан-нубаля»
+
+@ keep-it-busy shore
+ar: *قال الإمام الشافعي*
+نفسك إن لم تشغلها بالحق شغلتك بالباطل
+
+وقال تعالى
+﴿وَمَن يَعۡشُ عَن ذِكۡرِ ٱلرَّحۡمَٰنِ نُقَيِّضۡ لَهُۥ شَيۡطَٰنࣰا فَهُوَ لَهُۥ قَرِينࣱ﴾
+
+ما استولى عليك الهاتف، ولا فتنك الغناء والمسلسلات، إلا حين ابتعدت عن كتاب الله وهدي الدين
+
+*فمتى تستيقظ من سكرة الفتنة وتُقبل على الله؟*
+en: *Imam Ash-Shafi‘i said*
+If you do not keep your soul busy with truth, it will keep you busy with falsehood
+
+And Allah says of whoever turns away from the remembrance of the Most Merciful that a devil becomes his companion
+﴿وَمَن يَعۡشُ عَن ذِكۡرِ ٱلرَّحۡمَٰنِ نُقَيِّضۡ لَهُۥ شَيۡطَٰنࣰا فَهُوَ لَهُۥ قَرِينࣱ﴾
+
+Your phone took hold of you, and songs and series charmed you, only when you moved away from the Book of Allah
+
+*When will you wake and turn to Allah?*
+fr: *L’imam Ash-Shafi‘i a dit*
+Si vous n’occupez pas votre âme par le vrai, elle vous occupera par le faux
+
+Et Allah dit de celui qui se détourne du rappel du Tout Miséricordieux qu’un diable devient son compagnon
+﴿وَمَن يَعۡشُ عَن ذِكۡرِ ٱلرَّحۡمَٰنِ نُقَيِّضۡ لَهُۥ شَيۡطَٰنࣰا فَهُوَ لَهُۥ قَرِينࣱ﴾
+
+Le téléphone ne vous a pris, les chansons et les séries ne vous ont séduit, que lorsque vous vous êtes éloigné du Livre d’Allah
+
+*Quand vous réveillerez-vous pour revenir à Allah ?*
+es: *El imam Ash-Shafi‘i dijo*
+Si no ocupa su alma con la verdad, ella lo ocupará con la falsedad
+
+Y Allah dice de quien se aparta del recuerdo del Compasivo que un demonio se vuelve su compañero
+﴿وَمَن يَعۡشُ عَن ذِكۡرِ ٱلرَّحۡمَٰنِ نُقَيِّضۡ لَهُۥ شَيۡطَٰنࣰا فَهُوَ لَهُۥ قَرِينࣱ﴾
+
+El teléfono se adueñó de usted, y las canciones y las series lo sedujeron, solo cuando se alejó del Libro de Allah
+
+*¿Cuándo despertará y volverá a Allah?*
+ru: *Имам Аш-Шафии сказал*
+Если вы не займёте душу истиной, она займёт вас ложью
+
+А о том, кто отворачивается от поминания Милостивого, Аллах говорит, что его спутником становится шайтан
+﴿وَمَن يَعۡشُ عَن ذِكۡرِ ٱلرَّحۡمَٰنِ نُقَيِّضۡ لَهُۥ شَيۡطَٰنࣰا فَهُوَ لَهُۥ قَرِينࣱ﴾
+
+Телефон завладел вами, а песни и сериалы увлекли вас лишь тогда, когда вы отдалились от Книги Аллаха
+
+*Когда же вы очнётесь и обратитесь к Аллаху?*
+note.ar: الجواب الكافي لابن القيم · الزخرف ٣٦
+note.en: Al-Jawab al-Kafi, Ibn al-Qayyim · Az-Zukhruf 36
+note.fr: Al-Jawab al-Kafi, Ibn al-Qayyim · Az-Zukhruf 36
+note.es: Al-Jawab al-Kafi, Ibn al-Qayyim · Az-Zukhruf 36
+note.ru: «Аль-Джаваб аль-кафи», Ибн аль-Каййим · Аз-Зухруф 36
+
+@ build-your-hereafter rain
+ar: *ابنِ آخرتك*
+
+فلن يقرأ القرآن بعد موتك عنك أحد
+ولن يصلّي عنك أحد
+ولن يتصدّق ويدعو دومًا عنك أحد
+
+ستُغلق صحيفتك في أي لحظة، وتدخل معك قبرك
+*فأعدّ لتلك اللحظة عملًا صالحًا*
+en: *Build your Hereafter*
+
+After your death no one will read the Quran in your place
+no one will pray in your place
+no one will give and supplicate for you without end
+
+Your record may close at any moment and enter the grave with you
+*so prepare good deeds for that moment*
+fr: *Bâtissez votre au-delà*
+
+Après votre mort, personne ne lira le Coran à votre place
+personne ne priera à votre place
+personne ne donnera ni n’invoquera sans cesse pour vous
+
+Votre registre peut se fermer à tout instant et entrer avec vous dans la tombe
+*préparez pour cet instant de bonnes œuvres*
+es: *Construya su otra vida*
+
+Después de su muerte nadie leerá el Corán en su lugar
+nadie rezará en su lugar
+nadie dará limosna ni suplicará siempre por usted
+
+Su registro puede cerrarse en cualquier momento y entrar con usted en la tumba
+*prepare buenas obras para ese momento*
+ru: *Стройте свою вечную жизнь*
+
+После вашей смерти никто не будет читать Коран за вас
+никто не будет молиться за вас
+никто не будет вечно подавать милостыню и просить за вас
+
+Ваша книга дел может закрыться в любую минуту и войти с вами в могилу
+*приготовьте к этой минуте добрые дела*
+
+@ a-passing-stage sea
+ar: *حين أدركت أن الحياة*
+ما هي إلا مرحلة عابرة، غدت في عيني أبسط مما تخيّلت
+
+فجعلت صلاتي وديني مرساتي، ومضيت فيها بسلام وراحة بال، دون عتب أو تعقيد
+
+*مطمئنًّا أن كل شيء بيد الله*
+en: *When I understood that life*
+is only a passing stage, it became simpler in my eyes than I had imagined
+
+So I made my prayer and my faith my anchor, and went on in peace, without blame or complication
+
+*sure that everything is in the hand of Allah*
+fr: *Quand j’ai compris que la vie*
+n’est qu’une étape passagère, elle m’a paru plus simple que je ne l’imaginais
+
+J’ai fait de ma prière et de ma religion mon ancre, et j’ai avancé en paix, sans reproche ni complication
+
+*certain que tout est dans la main d’Allah*
+es: *Cuando comprendí que la vida*
+no es más que una etapa pasajera, se volvió a mis ojos más sencilla de lo que imaginaba
+
+Hice de mi oración y mi religión mi ancla, y seguí en paz, sin reproches ni complicaciones
+
+*con la certeza de que todo está en manos de Allah*
+ru: *Когда я понял, что жизнь*
+лишь короткий отрезок пути, она стала в моих глазах проще, чем я думал
+
+Я сделал молитву и веру своим якорем и пошёл дальше спокойно, без упрёков и сложностей
+
+*уверенный, что всё в руках Аллаха*
+
+@ wishes stars
+ar: *أمنيات الإنسان في القرآن*
+
+﴿يَٰلَيۡتَنِي قَدَّمۡتُ لِحَيَاتِي﴾
+﴿يَٰلَيۡتَنِي لَمۡ أُوتَ كِتَٰبِيَهۡ﴾
+﴿لَيۡتَنِي لَمۡ أَتَّخِذۡ فُلَانًا خَلِيلࣰا﴾
+﴿يَٰلَيۡتَنَآ أَطَعۡنَا ٱللَّهَ وَأَطَعۡنَا ٱلرَّسُولَا۠﴾
+﴿يَٰلَيۡتَنِي ٱتَّخَذۡتُ مَعَ ٱلرَّسُولِ سَبِيلࣰا﴾
+﴿يَٰلَيۡتَنِي كُنتُ مَعَهُمۡ فَأَفُوزَ فَوۡزًا عَظِيمࣰا﴾
+
+*أمنيات بين أيدينا الآن، فلنتداركها ما دمنا أحياء*
+en: *What people will wish for, in the Quran*
+to have prepared for this life, not to have been given their record, not to have taken a certain friend, to have obeyed Allah and the Messenger, to have taken the way with him, to have been with the believers
+
+﴿يَٰلَيۡتَنِي قَدَّمۡتُ لِحَيَاتِي﴾
+﴿يَٰلَيۡتَنِي لَمۡ أُوتَ كِتَٰبِيَهۡ﴾
+﴿لَيۡتَنِي لَمۡ أَتَّخِذۡ فُلَانًا خَلِيلࣰا﴾
+﴿يَٰلَيۡتَنَآ أَطَعۡنَا ٱللَّهَ وَأَطَعۡنَا ٱلرَّسُولَا۠﴾
+﴿يَٰلَيۡتَنِي ٱتَّخَذۡتُ مَعَ ٱلرَّسُولِ سَبِيلࣰا﴾
+﴿يَٰلَيۡتَنِي كُنتُ مَعَهُمۡ فَأَفُوزَ فَوۡزًا عَظِيمࣰا﴾
+
+*These wishes are in our hands now, while we live*
+fr: *Ce que l’être humain souhaitera, dans le Coran*
+avoir préparé cette vie, ne pas avoir reçu son livre, ne pas avoir pris un tel pour ami, avoir obéi à Allah et au Messager, avoir suivi le chemin avec lui, avoir été avec les croyants
+
+﴿يَٰلَيۡتَنِي قَدَّمۡتُ لِحَيَاتِي﴾
+﴿يَٰلَيۡتَنِي لَمۡ أُوتَ كِتَٰبِيَهۡ﴾
+﴿لَيۡتَنِي لَمۡ أَتَّخِذۡ فُلَانًا خَلِيلࣰا﴾
+﴿يَٰلَيۡتَنَآ أَطَعۡنَا ٱللَّهَ وَأَطَعۡنَا ٱلرَّسُولَا۠﴾
+﴿يَٰلَيۡتَنِي ٱتَّخَذۡتُ مَعَ ٱلرَّسُولِ سَبِيلࣰا﴾
+﴿يَٰلَيۡتَنِي كُنتُ مَعَهُمۡ فَأَفُوزَ فَوۡزًا عَظِيمࣰا﴾
+
+*Ces souhaits sont entre nos mains maintenant, tant que nous vivons*
+es: *Lo que el ser humano deseará, en el Corán*
+haber preparado esta vida, no haber recibido su registro, no haber tomado a cierto amigo, haber obedecido a Allah y al Mensajero, haber seguido el camino con él, haber estado con los creyentes
+
+﴿يَٰلَيۡتَنِي قَدَّمۡتُ لِحَيَاتِي﴾
+﴿يَٰلَيۡتَنِي لَمۡ أُوتَ كِتَٰبِيَهۡ﴾
+﴿لَيۡتَنِي لَمۡ أَتَّخِذۡ فُلَانًا خَلِيلࣰا﴾
+﴿يَٰلَيۡتَنَآ أَطَعۡنَا ٱللَّهَ وَأَطَعۡنَا ٱلرَّسُولَا۠﴾
+﴿يَٰلَيۡتَنِي ٱتَّخَذۡتُ مَعَ ٱلرَّسُولِ سَبِيلࣰا﴾
+﴿يَٰلَيۡتَنِي كُنتُ مَعَهُمۡ فَأَفُوزَ فَوۡزًا عَظِيمࣰا﴾
+
+*Estos deseos están ahora en nuestras manos, mientras vivimos*
+ru: *Чего пожелает человек, по словам Корана*
+заранее потрудиться для этой жизни, не получать своей книги, не брать такого-то в друзья, повиноваться Аллаху и Посланнику, идти вместе с ним, быть среди верующих
+
+﴿يَٰلَيۡتَنِي قَدَّمۡتُ لِحَيَاتِي﴾
+﴿يَٰلَيۡتَنِي لَمۡ أُوتَ كِتَٰبِيَهۡ﴾
+﴿لَيۡتَنِي لَمۡ أَتَّخِذۡ فُلَانًا خَلِيلࣰا﴾
+﴿يَٰلَيۡتَنَآ أَطَعۡنَا ٱللَّهَ وَأَطَعۡنَا ٱلرَّسُولَا۠﴾
+﴿يَٰلَيۡتَنِي ٱتَّخَذۡتُ مَعَ ٱلرَّسُولِ سَبِيلࣰا﴾
+﴿يَٰلَيۡتَنِي كُنتُ مَعَهُمۡ فَأَفُوزَ فَوۡزًا عَظِيمࣰا﴾
+
+*Всё это сейчас в наших руках, пока мы живы*
+note.ar: الفجر ٢٤ · الحاقة ٢٥ · الفرقان ٢٧، ٢٨ · الأحزاب ٦٦ · النساء ٧٣
+note.en: Al-Fajr 24 · Al-Haqqah 25 · Al-Furqan 27, 28 · Al-Ahzab 66 · An-Nisa 73
+note.fr: Al-Fajr 24 · Al-Haqqa 25 · Al-Furqan 27, 28 · Al-Ahzab 66 · An-Nisa 73
+note.es: Al-Fajr 24 · Al-Haqqa 25 · Al-Furqan 27, 28 · Al-Ahzab 66 · An-Nisa 73
+note.ru: Аль-Фаджр 24 · Аль-Хакка 25 · Аль-Фуркан 27, 28 · Аль-Ахзаб 66 · Ан-Ниса 73
+
+@ be-ready rain
+ar: كن مستعدًّا للآخرة
+فلا تدري متى يكون *الرحيل*
+واعلم أن أمامك مواقف كثيرة
+
+الموت، البرزخ، الميزان، الصراط، الجنة، النار
+en: Be ready for the Hereafter
+you do not know when the *departure* will be
+and know that much lies ahead of you
+
+Death, the barzakh, the scale, the bridge, Paradise, the Fire
+fr: Soyez prêt pour l’au-delà
+vous ne savez pas quand viendra *le départ*
+et sachez que bien des étapes vous attendent
+
+La mort, le barzakh, la balance, le pont, le Paradis, le Feu
+es: Esté listo para la otra vida
+no sabe cuándo será *la partida*
+y sepa que le esperan muchas estaciones
+
+La muerte, el barzaj, la balanza, el puente, el Paraíso, el Fuego
+ru: Будьте готовы к вечной жизни
+вы не знаете, когда настанет *время уходить*
+и знайте, что впереди многое
+
+Смерть, барзах, весы, мост, Рай, Огонь
+verse: 71:4:9-18 | إِنَّ أَجَلَ ٱللَّهِ إِذَا جَآءَ لَا يُؤَخَّرُۚ لَوۡ كُنتُمۡ تَعۡلَمُونَ
+
+@ countless-blessings shore
+ar: *سرير في المنزل*
+أفضل من سرير في المستشفى
+
+*وضيق في الرزق*
+أفضل من ضيق في التنفّس
+en: *A bed at home*
+is better than a bed in hospital
+
+*Tight means*
+are better than tight breath
+fr: *Un lit à la maison*
+vaut mieux qu’un lit à l’hôpital
+
+*Manquer d’argent*
+vaut mieux que manquer d’air
+es: *Una cama en casa*
+es mejor que una cama en el hospital
+
+*Que falte el dinero*
+es mejor que falte el aire
+ru: *Кровать дома*
+лучше кровати в больнице
+
+*Нехватка денег*
+лучше нехватки воздуха
+verse: 16:18:1-6 | وَإِن تَعُدُّواْ نِعۡمَةَ ٱللَّهِ لَا تُحۡصُوهَآۗ

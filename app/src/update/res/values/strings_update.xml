@@ -1,0 +1,26 @@
+<resources>
+    <string name="update_found">توجد نسخة أحدث من رُتّلت</string>
+    <string name="update_size">الحجم %1$s ميغابايت، والاتصال الحالي محدود البيانات.</string>
+    <string name="update_download">تنزيل وتثبيت</string>
+    <string name="update_loading">تنزيل النسخة الأحدث</string>
+    <string name="update_progress">%1$s٪ من %2$s ميغابايت</string>
+    <string name="update_ready">النسخة الأحدث جاهزة</string>
+    <string name="update_keeps">تبقى نافذة التثبيت أمامك حتى ينتهي، ثم اضغط «فتح». لا يتغيّر شيء من مشاريعك وإعداداتك.</string>
+    <string name="update_waits">تُثبَّت بعد انتهاء التلاوة أو التحرير أو التصدير.</string>
+    <string name="update_refused">لم يكتمل التثبيت. يمكنك المحاولة مرة أخرى.</string>
+    <string name="update_install">تثبيت</string>
+    <string name="update_check">التحقق من آخر إصدار</string>
+    <string name="update_title">تحديث رُتّلت</string>
+    <string name="update_version">%1$s · %2$s، %3$s</string>
+    <string name="update_installed">المثبّت على جهازك: %1$s</string>
+    <string name="update_looking">جارٍ التحقق من آخر إصدار</string>
+    <string name="update_latest">لديك آخر إصدار</string>
+    <string name="update_again">التحقق مرة أخرى</string>
+    <string name="update_unreachable">تعذّر التحقق</string>
+    <string name="update_unreachable_about">تأكد من اتصالك بالإنترنت، ثم حاول مرة أخرى.</string>
+    <string name="update_broken">لم يكتمل التنزيل. تأكد من اتصالك، ويُستكمل من حيث توقف.</string>
+    <string name="update_opening">يفتح النظام نافذة التثبيت. اضغط فيها «تحديث»، وانتظر حتى يكتمل.</string>
+    <string name="update_browser">تنزيل الملف من المتصفح</string>
+    <string name="update_done">حُدّث رُتّلت إلى آخر إصدار</string>
+    <string name="update_done_about">بقيت مشاريعك وإعداداتك كما هي.</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The word with no ground, for screens inside the app. Its colours follow day and night. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="116.8dp" android:height="113.025dp"
+    android:viewportWidth="11.68" android:viewportHeight="11.303">
+    <group android:name="word" android:scaleX="1" android:scaleY="1" android:translateX="0.3" android:translateY="1.903">
+        <path android:name="letter_ra" android:pathData="@string/ruttilat_letter_ra">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="0" android:endY="9.1" android:startColor="@color/ruttilat_ink_top" android:endColor="@color/ruttilat_ink_bottom" />
+            </aapt:attr>
+        </path>
+        <path android:name="letters_ta_lam_ta" android:pathData="@string/ruttilat_letters_ta_lam_ta">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="0" android:endY="9.1" android:startColor="@color/ruttilat_ink_top" android:endColor="@color/ruttilat_ink_bottom" />
+            </aapt:attr>
+        </path>
+        <path android:name="dot_first_right" android:pathData="@string/ruttilat_dot_first_right">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="0" android:startY="1.9" android:endX="0" android:endY="4.8" android:startColor="@color/ruttilat_dot_top" android:endColor="@color/ruttilat_dot_bottom" />
+            </aapt:attr>
+        </path>
+        <path android:name="dot_first_left" android:pathData="@string/ruttilat_dot_first_left">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="0" android:startY="1.9" android:endX="0" android:endY="4.8" android:startColor="@color/ruttilat_dot_top" android:endColor="@color/ruttilat_dot_bottom" />
+            </aapt:attr>
+        </path>
+        <path android:name="dot_last_right" android:pathData="@string/ruttilat_dot_last_right">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="0" android:startY="1.9" android:endX="0" android:endY="4.8" android:startColor="@color/ruttilat_dot_top" android:endColor="@color/ruttilat_dot_bottom" />
+            </aapt:attr>
+        </path>
+        <path android:name="dot_last_left" android:pathData="@string/ruttilat_dot_last_left">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="0" android:startY="1.9" android:endX="0" android:endY="4.8" android:startColor="@color/ruttilat_dot_top" android:endColor="@color/ruttilat_dot_bottom" />
+            </aapt:attr>
+        </path>
+        <path android:name="damma" android:fillColor="@color/ruttilat_vowel" android:pathData="@string/ruttilat_damma" />
+        <path android:name="shadda" android:fillColor="@color/ruttilat_vowel" android:pathData="@string/ruttilat_shadda" />
+        <path android:name="kasra" android:fillColor="@color/ruttilat_vowel" android:pathData="@string/ruttilat_kasra" />
+        <path android:name="fatha" android:fillColor="@color/ruttilat_vowel" android:pathData="@string/ruttilat_fatha" />
+        <path android:name="sukun" android:fillColor="@color/ruttilat_vowel" android:pathData="@string/ruttilat_sukun" />
+    </group>
+</vector>

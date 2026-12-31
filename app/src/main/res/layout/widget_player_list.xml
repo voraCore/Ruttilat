@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/list_row" android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:background="@drawable/widget_touch" android:gravity="center_vertical" android:minHeight="52dp" android:orientation="horizontal" android:paddingHorizontal="16dp" android:paddingVertical="6dp">
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:id="@+id/list_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="1" android:textAlignment="viewStart" android:textColor="@color/widget_title" android:textSize="14sp" />
+        <TextView android:id="@+id/list_count" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="1" android:textAlignment="viewStart" android:textColor="@color/widget_detail" android:textSize="12sp" />
+    </LinearLayout>
+    <ImageView android:id="@+id/list_mark" android:layout_width="20dp" android:layout_height="20dp" android:importantForAccessibility="no" android:src="@drawable/widget_play" />
+</LinearLayout>

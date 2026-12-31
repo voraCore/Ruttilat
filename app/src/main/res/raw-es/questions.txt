@@ -1,0 +1,54 @@
+# Preguntas y respuestas
+@ 31 de diciembre de 2026
+
+## ¿Cómo hago el video de una aleya?
+En «Estudio», toque «Nuevo video» y elija la sura, las aleyas y el recitador. Cambie el texto, el fondo, los cuadros y la traducción desde la barra bajo la vista previa y elija las palabras de cada cuadro en «Versículos» y luego «División», incluso las ya leídas. Luego toque «Exportar». En Android 10 y posteriores el video se guarda en Movies/Ruttilat; en versiones anteriores usted elige el lugar. Para guardar el momento que se ve como imagen, abra el menú del editor. El formato es vertical, publicación, cuadrado u horizontal.
+
+## ¿Cómo escribo el nombre de mi página en el video?
+En «Capas», toque «Añadir texto» y cambie su color, su lugar y su momento, o arrástrelo en la vista previa. Para usar el mismo aspecto en otros videos, abra «Estilos» y toque «Guardar este estilo».
+
+## ¿Cómo marco yo los tiempos de las palabras?
+Abra el proyecto y luego «Tiempos de las palabras». Elija una aleya y toque con cada palabra mientras se recita; después mueva los límites sobre la onda del sonido. En la misma página divide una aleya larga, une aleyas cortas y marca los tiempos de la traducción. El texto de la aleya no cambia.
+
+## ¿Cómo marco los tiempos de una recitación que no los tiene?
+Elija la grabación como recitador del proyecto y después elija marcar los tiempos de sus aleyas, o «Solo sonido e imagen» para un video sin aleyas. En la página de tiempos, marque dónde empieza y termina cada aleya, con el sonido en marcha o parado, y arrastre los bordes para corregirlos. «Dibujar capas» coloca todas las aleyas sobre la onda de una vez, para ajustarlas mientras escucha. Deje silencio entre las aleyas o únalas, y divida una aleya larga en partes. Lo que marca se guarda en un archivo propio que elegirá después, y la grabación no cambia.
+
+## ¿Puedo traer el sonido de YouTube?
+No. Las condiciones de YouTube prohíben descargar su sonido, y Ruttilat no lo hace. Pegue un enlace directo a un archivo de sonido o video, o elija un archivo de su dispositivo.
+
+## ¿Cómo termino el trabajo en un programa de edición?
+En «Exportar», abra «Sonido y tiempos» y elija el programa: AbsentMotion o CapCraft en el teléfono, CapCut, Final Cut Pro o DaVinci Resolve en la computadora. Las aleyas, la traducción y los detalles llegan como textos que puede editar allí, con el sonido, el fondo, la letra del Mushaf y una guía. Ruttilat indica antes de exportar lo que el programa no recibe. Para otros programas hay archivos simples como SRT.
+
+## ¿Dónde encuentro lo que guardé para mí?
+En «Mi contenido», desde el estudio, el reproductor y la televisión. Añádalo desde «Exportar», «Sonido y tiempos» y «Guardar en Ruttilat». La recitación queda en su dispositivo con sus tiempos y funciona sin conexión.
+
+## ¿Qué diferencia hay entre los dos Mushaf de Warsh?
+Los dos siguen la riwaya de Warsh de Nafi y sus palabras son las mismas. Cambian la letra, el número de páginas y la numeración de algunas aleyas.
+- «Vía de al-Azraq»: las páginas de un Mushaf impreso tal como son, 706 páginas. Cada página se obtiene al abrirla y queda en su dispositivo.
+- «Letra de Medina»: 604 páginas dentro de la aplicación. Aquí el punto de la fa va debajo, la qaf lleva un solo punto encima, y la fa, la qaf y la nun no llevan puntos al final de la palabra. Es la escritura del propio Mushaf; no falta nada en la pantalla.
+- Al cambiar de uno a otro, su lugar y sus marcadores siguen en la misma aleya.
+
+## ¿Por qué no encuentro a un recitador en el Mushaf o el estudio?
+Cada fuente muestra cinco recitadores. Toque su nombre para ver la lista completa, o escriba un nombre para buscarlo en todas las fuentes. Con «Ordenar las fuentes» fija primero la fuente que prefiera.
+El Mushaf muestra las recitaciones con tiempos publicados, palabra por palabra o aleya por aleya, en su riwaya, porque el texto sigue la voz. En el estudio elige entre las fuentes, sus listas, sus favoritos, o con un enlace o un archivo propio. Desde cualquier grabación de la aplicación, abra los tres puntos y toque «Usar en el estudio». Todos los recitadores están en «Reproductor» para escuchar.
+
+## ¿Qué funciona sin conexión?
+El Mushaf de Warsh con letra de Medina, los Mushaf y recitaciones que descargó, los proyectos cuya recitación ya se obtuvo y su contenido guardado. También quedan las páginas leídas y el texto de las aleyas escuchadas, salvo que lo desactive en los ajustes. Para descargar o borrar un Mushaf completo o recitaciones, abra «Más» y luego «Gestionar las descargas».
+
+## ¿Cómo paso todo a otro teléfono?
+En «Más» y luego «Copia de seguridad», guarde un archivo y restáurelo desde el mismo lugar en el otro teléfono. El archivo no incluye las recitaciones descargadas ni su contenido guardado, imágenes y videos.
+
+## ¿Cómo uso la televisión?
+En «Reproductor», abra «Televisión» y elija el recitador y las suras. Puede cambiar el fondo mientras se reproduce e ir a cualquier sura o aleya. Un ciclo guardado continúa donde se detuvo. Mientras escucha, el botón de pantalla del reproductor muestra la misma recitación, y vuelve al reproductor en el mismo punto. En «Aspecto de la televisión» puede mostrar el nombre del recitador y mantener fijo lo que elija: la aleya, la traducción o los detalles.
+
+## ¿Por qué no me llega el recordatorio de lectura?
+Compruebe que el recordatorio está activado en la página de la jatma y que las notificaciones de Ruttilat están permitidas en los ajustes del teléfono. No llega ningún recordatorio el día cuya lectura ya hizo. Algunos teléfonos detienen las aplicaciones para ahorrar batería; excluya a Ruttilat.
+
+## ¿Sabe Ruttilat quién lo usa?
+No. Una vez al día como máximo, la aplicación avisa a su sitio de que se ha abierto, para conocer el número de usuarios y sus países. No se envía ningún nombre ni identificador de su dispositivo, y no se guarda la dirección de red, solo el total. Desactívelo en «Más» y después «Participar en el recuento de usuarios».
+
+## ¿Todo es gratuito?
+Sí. No hay cuenta, ni publicidad, ni funciones de pago.
+
+## ¿Dónde informo de un problema?
+En la comunidad de Ruttilat en Discord o en la página de problemas de GitHub. Indique el modelo del teléfono, la versión de Android y qué estaba haciendo.

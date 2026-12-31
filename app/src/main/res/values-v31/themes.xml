@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Ruttilat" parent="Theme.Ruttilat.Base">
+        <item name="android:windowSplashScreenBackground">@color/ruttilat_window</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ruttilat_mark_drawn</item>
+        <item name="android:windowSplashScreenAnimationDuration">980</item>
+    </style>
+</resources>

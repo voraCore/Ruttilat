@@ -1,0 +1,12 @@
+<resources>
+    <color name="window_background">#F7F3E9</color>
+    <color name="window_accent">#1C5B4B</color>
+    <!-- The home screen widget keeps the deep green of the leading cards by day and by night. -->
+    <color name="widget_top">#1C5B4B</color>
+    <color name="widget_bottom">#0C3730</color>
+    <color name="widget_label">#CFF3E1</color>
+    <color name="widget_title">#FFFBF0</color>
+    <color name="widget_detail">#93DDBB</color>
+    <color name="widget_line">#24FFFFFF</color>
+    <color name="widget_progress">#E6C27D</color>
+</resources>

@@ -1,0 +1,54 @@
+# Questions and answers
+@ 31 December 2026
+
+## How do I make a video of a verse?
+In “Studio”, press “New video” and choose the surah, the verses and the reciter. Change the text, background, frames and translation from the bar under the preview, and choose the words of each frame in “Verses”, then “Division”, even words read before it. Then press “Export”. On Android 10 and later the video is saved in Movies/Ruttilat; on older versions you choose the place. To keep the moment in view as a picture, open the menu of the editor. The shape is portrait, post, square or landscape.
+
+## How do I put the name of my page on the video?
+In “Layers”, press “Add text”, then change its colour, place and time, or drag it in the preview. To use the same appearance in other videos, open “Looks” and press “Keep this look”.
+
+## How do I time the words myself?
+Open the project, then “Word timing”. Choose a verse and tap with each word while it is recited, then move the edges on the sound wave. On the same page you divide a long verse, join short ones and time the translation. The text of the verse stays as it is.
+
+## How do I time a recitation that has no timing?
+Choose the recording under the reciter of the project, then choose to time its verses, or “Sound and picture only” for a video without verses. On the timing page, mark where each verse begins and ends, with the sound playing or stopped, then drag the edges to correct them. “Draw layers” places all the verses on the wave at once, so that you adjust them while you listen. Leave silence between the verses or join them, and divide a long verse into parts. What you time is kept as a file of its own that you choose later, and the recording does not change.
+
+## Can I bring sound from YouTube?
+No. The terms of YouTube forbid downloading its sound, and Ruttilat does not do it. Paste a direct link to a sound or video file, or choose a file from your device.
+
+## How do I finish the work in an editing program?
+Under “Export”, open “Sound and timing” and choose the program: AbsentMotion or CapCraft on the phone, CapCut, Final Cut Pro or DaVinci Resolve on a computer. The verses, the translation and the details arrive as texts you can edit there, with the sound, the background, the font of the Mushaf and a guide. Ruttilat says before exporting what the program does not receive. For other programs there are plain files such as SRT.
+
+## Where do I find what I kept for myself?
+Under “My content” in the studio, the player and the television. Add to it from “Export”, then “Sound and timing”, then “Keep it in Ruttilat”. The recitation stays on your device with its times and works offline.
+
+## What is the difference between the two Warsh Mushafs?
+Both are the riwayah of Warsh from Nafi, and their words are the same. They differ in script, number of pages and the numbering of some verses.
+- “By the way of al-Azraq”: the pages of a printed Mushaf as they are, 706 pages. Each page is fetched when you open it and stays on your device.
+- “Madinah script”: 604 pages inside the app. Here the dot of fa is below the letter, qaf has one dot above, and fa, qaf and nun have no dots at the end of a word. This is the writing of the Mushaf itself, not something missing on the screen.
+- When you switch between them, your place and your bookmarks stay on the same verse.
+
+## Why can’t I find a reciter in the Mushaf or the studio?
+Five reciters stand under each source. Tap the name of the source to see its whole list, or type a name to look for it in every source. “Arrange the sources” pins the source you want first.
+The Mushaf shows recitations with published timing, word by word or verse by verse, in your riwayah, because the text follows the voice. In the studio you choose from the sources, your lists, your favourites, or a link or a file of your own. From any recording in the app, open the three dots and press “Use in the studio”. All reciters are in “Player” for listening.
+
+## What works without a connection?
+The Warsh Mushaf in the Madinah script, the Mushafs and recitations you downloaded, projects whose recitation was already fetched, and your own content. Pages you have read and the text of verses you have heard also stay, unless you turn that off in the settings. To download or delete a whole Mushaf or recitations, open “More”, then “Manage downloads”.
+
+## How do I move everything to another phone?
+In “More”, then “Backup”, save one file, then restore it from the same place on the other phone. The file does not hold downloaded recitations, nor your own content, pictures and videos.
+
+## How do I use the television?
+In “Player”, open “Television” and choose the reciter and the surahs. You can change the background while it plays and go to any surah or verse. A saved cycle continues from where it stopped. While you listen, the screen button in the player shows the same recitation, and you return to the player at the same place. Under “Television look” you can show the reciter’s name and keep what you choose of the verse, the translation and the details fixed in place.
+
+## Why don’t I get the reading reminder?
+Check that the reminder is on in the khatma page and that Ruttilat’s notifications are allowed in the phone settings. No reminder comes on a day whose reading is done. Some phones stop apps to save battery; exclude Ruttilat from that.
+
+## Does Ruttilat know who uses it?
+No. At most once a day the app tells its site that it was opened, so that the number of users and their countries are known. No name and no identifier of your device is sent, and the network address is not kept, only the total. Turn this off in “More”, then “Take part in counting users”.
+
+## Is everything free?
+Yes. There is no account, no advertising and nothing to pay for.
+
+## Where do I report a problem?
+In the Ruttilat community on Discord, or on the issues page on GitHub. Mention your phone model, the Android version and what you were doing.

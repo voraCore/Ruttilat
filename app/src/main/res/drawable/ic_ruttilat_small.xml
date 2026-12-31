@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- For the status bar and other places of 24 dp: one colour, with the damma and the shadda alone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <group android:name="word" android:scaleX="1.629" android:scaleY="1.629" android:translateX="1.511" android:translateY="3.908">
+        <path android:name="letter_ra" android:fillColor="#FFFFFF" android:pathData="@string/ruttilat_letter_ra" />
+        <path android:name="letters_ta_lam_ta" android:fillColor="#FFFFFF" android:pathData="@string/ruttilat_letters_ta_lam_ta" />
+        <path android:name="dots" android:fillColor="#FFFFFF" android:pathData="@string/ruttilat_small_dots" />
+        <path android:name="vowels" android:fillColor="#FFFFFF" android:pathData="@string/ruttilat_small_marks" />
+    </group>
+</vector>

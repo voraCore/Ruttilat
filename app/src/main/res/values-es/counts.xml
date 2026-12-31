@@ -1,0 +1,112 @@
+<resources>
+    <plurals name="recitations_count">
+        <item quantity="one">%1$s recitación</item>
+        <item quantity="many">%1$s recitaciones</item>
+        <item quantity="other">%1$s recitaciones</item>
+    </plurals>
+    <plurals name="sources_count">
+        <item quantity="one">%1$s fuente</item>
+        <item quantity="many">%1$s fuentes</item>
+        <item quantity="other">%1$s fuentes</item>
+    </plurals>
+    <plurals name="reciters_count">
+        <item quantity="one">%1$s recitador</item>
+        <item quantity="many">%1$s recitadores</item>
+        <item quantity="other">%1$s recitadores</item>
+    </plurals>
+    <plurals name="surahs_count">
+        <item quantity="one">%1$s sura</item>
+        <item quantity="many">%1$s suras</item>
+        <item quantity="other">%1$s suras</item>
+    </plurals>
+    <plurals name="verses_count">
+        <item quantity="one">%1$s aleya</item>
+        <item quantity="many">%1$s aleyas</item>
+        <item quantity="other">%1$s aleyas</item>
+    </plurals>
+    <plurals name="translations_count">
+        <item quantity="one">%1$s traducción</item>
+        <item quantity="many">%1$s traducciones</item>
+        <item quantity="other">%1$s traducciones</item>
+    </plurals>
+    <plurals name="recordings_count">
+        <item quantity="one">%1$s grabación</item>
+        <item quantity="many">%1$s grabaciones</item>
+        <item quantity="other">%1$s grabaciones</item>
+    </plurals>
+    <plurals name="days_count">
+        <item quantity="one">%1$s día</item>
+        <item quantity="many">%1$s días</item>
+        <item quantity="other">%1$s días</item>
+    </plurals>
+    <plurals name="day_unit">
+        <item quantity="one">día</item>
+        <item quantity="many">días</item>
+        <item quantity="other">días</item>
+    </plurals>
+    <plurals name="juz_count">
+        <item quantity="one">%1$s yuz</item>
+        <item quantity="many">%1$s yuz</item>
+        <item quantity="other">%1$s yuz</item>
+    </plurals>
+    <plurals name="quarters_count">
+        <item quantity="one">%1$s cuarto</item>
+        <item quantity="many">%1$s cuartos</item>
+        <item quantity="other">%1$s cuartos</item>
+    </plurals>
+    <plurals name="streak_suffix">
+        <item quantity="one">" · %1$s día seguido"</item>
+        <item quantity="many">" · %1$s días seguidos"</item>
+        <item quantity="other">" · %1$s días seguidos"</item>
+    </plurals>
+    <plurals name="khatma_late">
+        <item quantity="one">Lleva %1$s día de atraso en su jatma</item>
+        <item quantity="many">Lleva %1$s días de atraso en su jatma</item>
+        <item quantity="other">Lleva %1$s días de atraso en su jatma</item>
+    </plurals>
+    <plurals name="khatma_ahead">
+        <item quantity="one">Lleva %1$s día de ventaja en su jatma</item>
+        <item quantity="many">Lleva %1$s días de ventaja en su jatma</item>
+        <item quantity="other">Lleva %1$s días de ventaja en su jatma</item>
+    </plurals>
+    <plurals name="merge_missed">
+        <item quantity="one">Repartir %1$s lectura en los días restantes</item>
+        <item quantity="many">Repartir %1$s lecturas en los días restantes</item>
+        <item quantity="other">Repartir %1$s lecturas en los días restantes</item>
+    </plurals>
+    <plurals name="merged_to_limit">
+        <item quantity="one">Ha repartido %1$s lectura: un cuarto de los días de la jatma, el máximo posible.</item>
+        <item quantity="many">Ha repartido %1$s lecturas: un cuarto de los días de la jatma, el máximo posible.</item>
+        <item quantity="other">Ha repartido %1$s lecturas: un cuarto de los días de la jatma, el máximo posible.</item>
+    </plurals>
+    <plurals name="still_late">
+        <item quantity="one">" Seguirá con %1$s día de atraso."</item>
+        <item quantity="many">" Seguirá con %1$s días de atraso."</item>
+        <item quantity="other">" Seguirá con %1$s días de atraso."</item>
+    </plurals>
+    <plurals name="readings_left">
+        <item quantity="one">Queda %1$s lectura. Sigue desde %2$s %3$s.</item>
+        <item quantity="many">Quedan %1$s lecturas. Sigue desde %2$s %3$s.</item>
+        <item quantity="other">Quedan %1$s lecturas. Sigue desde %2$s %3$s.</item>
+    </plurals>
+    <plurals name="running_downloads">
+        <item quantity="one">%1$s descarga en curso</item>
+        <item quantity="many">%1$s descargas en curso</item>
+        <item quantity="other">%1$s descargas en curso</item>
+    </plurals>
+    <plurals name="series_count">
+        <item quantity="one">%1$s serie</item>
+        <item quantity="many">%1$s series</item>
+        <item quantity="other">%1$s series</item>
+    </plurals>
+    <plurals name="lessons_count">
+        <item quantity="one">%1$s lección</item>
+        <item quantity="many">%1$s lecciones</item>
+        <item quantity="other">%1$s lecciones</item>
+    </plurals>
+    <plurals name="every_hours">
+        <item quantity="one">Cada hora</item>
+        <item quantity="many">Cada %1$s horas</item>
+        <item quantity="other">Cada %1$s horas</item>
+    </plurals>
+</resources>

@@ -1,0 +1,26 @@
+<resources>
+    <string name="update_found">A newer Ruttilat is available</string>
+    <string name="update_size">%1$s MB, and this connection has limited data.</string>
+    <string name="update_download">Download and install</string>
+    <string name="update_loading">Downloading the newer version</string>
+    <string name="update_progress">%1$s%% of %2$s MB</string>
+    <string name="update_ready">The newer version is ready</string>
+    <string name="update_keeps">The installation window stays in front of you until it ends, then press “Open”. Your projects and settings stay as they are.</string>
+    <string name="update_waits">It installs after the recitation, editing or export ends.</string>
+    <string name="update_refused">The installation did not finish. You can try again.</string>
+    <string name="update_install">Install</string>
+    <string name="update_check">Check for the latest version</string>
+    <string name="update_title">Ruttilat update</string>
+    <string name="update_version">%1$s · %2$s, %3$s</string>
+    <string name="update_installed">Installed on your device: %1$s</string>
+    <string name="update_looking">Checking for the latest version</string>
+    <string name="update_latest">You have the latest version</string>
+    <string name="update_again">Check again</string>
+    <string name="update_unreachable">Could not check</string>
+    <string name="update_unreachable_about">Make sure you are online, then try again.</string>
+    <string name="update_broken">The download did not finish. Check your connection; it continues where it stopped.</string>
+    <string name="update_opening">The system is opening its installation window. Press “Update” there and wait until it is done.</string>
+    <string name="update_browser">Download the file in the browser</string>
+    <string name="update_done">Ruttilat was updated to the latest version</string>
+    <string name="update_done_about">Your projects and settings stayed as they were.</string>
+</resources>

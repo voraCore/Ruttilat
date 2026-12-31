@@ -1,0 +1,13 @@
+Uthmanic Warsh, version 3.0 — app/src/main/res/font/uthmanic_warsh.ttf
+
+Copyright (c) King Fahd Glorious Quran Printing Complex (KFGQPC), AlMadinah
+AlMunawarrah, Kingdom of Saudi Arabia. All Rights Reserved.
+
+The file is the one published at
+https://github.com/quran-ws/quran-text (commit c5b9936,
+data/fonts/UthmanicWarsh-v-3.0.ttf). It is distributed free of charge and is
+neither sold, modified, converted nor renamed inside. The text of Warsh is
+shown in this font only, from its own outlines.
+
+The conditions of the Complex for its Uthmanic fonts are reproduced in
+KFGQPC-Hafs-EULA.txt.

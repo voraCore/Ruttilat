@@ -1,0 +1,156 @@
+<resources>
+    <plurals name="recitations_count">
+        <item quantity="one">تلاوة واحدة</item>
+        <item quantity="two">تلاوتان</item>
+        <item quantity="few">%1$s تلاوات</item>
+        <item quantity="many">%1$s تلاوة</item>
+        <item quantity="other">%1$s تلاوة</item>
+    </plurals>
+    <plurals name="sources_count">
+        <item quantity="one">مصدر واحد</item>
+        <item quantity="two">مصدران</item>
+        <item quantity="few">%1$s مصادر</item>
+        <item quantity="many">%1$s مصدرًا</item>
+        <item quantity="other">%1$s مصدر</item>
+    </plurals>
+    <plurals name="reciters_count">
+        <item quantity="one">قارئ واحد</item>
+        <item quantity="two">قارئان</item>
+        <item quantity="few">%1$s قرّاء</item>
+        <item quantity="many">%1$s قارئًا</item>
+        <item quantity="other">%1$s قارئ</item>
+    </plurals>
+    <plurals name="surahs_count">
+        <item quantity="one">سورة واحدة</item>
+        <item quantity="two">سورتان</item>
+        <item quantity="few">%1$s سور</item>
+        <item quantity="many">%1$s سورة</item>
+        <item quantity="other">%1$s سورة</item>
+    </plurals>
+    <plurals name="verses_count">
+        <item quantity="one">آية واحدة</item>
+        <item quantity="two">آيتان</item>
+        <item quantity="few">%1$s آيات</item>
+        <item quantity="many">%1$s آية</item>
+        <item quantity="other">%1$s آية</item>
+    </plurals>
+    <plurals name="translations_count">
+        <item quantity="one">ترجمة واحدة</item>
+        <item quantity="two">ترجمتان</item>
+        <item quantity="few">%1$s ترجمات</item>
+        <item quantity="many">%1$s ترجمة</item>
+        <item quantity="other">%1$s ترجمة</item>
+    </plurals>
+    <plurals name="recordings_count">
+        <item quantity="one">تسجيل واحد</item>
+        <item quantity="two">تسجيلان</item>
+        <item quantity="few">%1$s تسجيلات</item>
+        <item quantity="many">%1$s تسجيلًا</item>
+        <item quantity="other">%1$s تسجيل</item>
+    </plurals>
+    <plurals name="days_count">
+        <item quantity="one">يوم واحد</item>
+        <item quantity="two">يومان</item>
+        <item quantity="few">%1$s أيام</item>
+        <item quantity="many">%1$s يومًا</item>
+        <item quantity="other">%1$s يوم</item>
+    </plurals>
+    <plurals name="day_unit">
+        <item quantity="one">يوم</item>
+        <item quantity="two">يوم</item>
+        <item quantity="few">أيام</item>
+        <item quantity="many">يومًا</item>
+        <item quantity="other">يوم</item>
+    </plurals>
+    <plurals name="juz_count">
+        <item quantity="one">جزء</item>
+        <item quantity="two">جزءان</item>
+        <item quantity="few">%1$s أجزاء</item>
+        <item quantity="many">%1$s جزءًا</item>
+        <item quantity="other">%1$s جزء</item>
+    </plurals>
+    <plurals name="quarters_count">
+        <item quantity="one">ربع</item>
+        <item quantity="two">ربعان</item>
+        <item quantity="few">%1$s أرباع</item>
+        <item quantity="many">%1$s ربعًا</item>
+        <item quantity="other">%1$s ربع</item>
+    </plurals>
+    <plurals name="streak_suffix">
+        <item quantity="one">" · يوم واحد على التوالي"</item>
+        <item quantity="two">" · يومان على التوالي"</item>
+        <item quantity="few">" · %1$s أيام على التوالي"</item>
+        <item quantity="many">" · %1$s يومًا على التوالي"</item>
+        <item quantity="other">" · %1$s يوم على التوالي"</item>
+    </plurals>
+    <plurals name="khatma_late">
+        <item quantity="one">أنت متأخر عن ختمتك بيوم واحد</item>
+        <item quantity="two">أنت متأخر عن ختمتك بيومين</item>
+        <item quantity="few">أنت متأخر عن ختمتك بـ%1$s أيام</item>
+        <item quantity="many">أنت متأخر عن ختمتك بـ%1$s يومًا</item>
+        <item quantity="other">أنت متأخر عن ختمتك بـ%1$s يوم</item>
+    </plurals>
+    <plurals name="khatma_ahead">
+        <item quantity="one">أنت سابق ختمتك بيوم واحد</item>
+        <item quantity="two">أنت سابق ختمتك بيومين</item>
+        <item quantity="few">أنت سابق ختمتك بـ%1$s أيام</item>
+        <item quantity="many">أنت سابق ختمتك بـ%1$s يومًا</item>
+        <item quantity="other">أنت سابق ختمتك بـ%1$s يوم</item>
+    </plurals>
+    <plurals name="merge_missed">
+        <item quantity="one">ادمج وردًا واحدًا في الأيام الباقية</item>
+        <item quantity="two">ادمج وردين في الأيام الباقية</item>
+        <item quantity="few">ادمج %1$s أوراد في الأيام الباقية</item>
+        <item quantity="many">ادمج %1$s وردًا في الأيام الباقية</item>
+        <item quantity="other">ادمج %1$s ورد في الأيام الباقية</item>
+    </plurals>
+    <plurals name="merged_to_limit">
+        <item quantity="one">دمجت وردًا واحدًا، وهو ربع أيام ختمتك وأقصى ما يُدمج.</item>
+        <item quantity="two">دمجت وردين، وهما ربع أيام ختمتك وأقصى ما يُدمج.</item>
+        <item quantity="few">دمجت %1$s أوراد، وهي ربع أيام ختمتك وأقصى ما يُدمج.</item>
+        <item quantity="many">دمجت %1$s وردًا، وهي ربع أيام ختمتك وأقصى ما يُدمج.</item>
+        <item quantity="other">دمجت %1$s ورد، وهي ربع أيام ختمتك وأقصى ما يُدمج.</item>
+    </plurals>
+    <plurals name="still_late">
+        <item quantity="one">" وتبقى متأخرًا بيوم واحد."</item>
+        <item quantity="two">" وتبقى متأخرًا بيومين."</item>
+        <item quantity="few">" وتبقى متأخرًا بـ%1$s أيام."</item>
+        <item quantity="many">" وتبقى متأخرًا بـ%1$s يومًا."</item>
+        <item quantity="other">" وتبقى متأخرًا بـ%1$s يوم."</item>
+    </plurals>
+    <plurals name="readings_left">
+        <item quantity="one">بقي ورد واحد. التالي من %2$s %3$s.</item>
+        <item quantity="two">بقي وردان. التالي من %2$s %3$s.</item>
+        <item quantity="few">بقي %1$s أوراد. التالي من %2$s %3$s.</item>
+        <item quantity="many">بقي %1$s وردًا. التالي من %2$s %3$s.</item>
+        <item quantity="other">بقي %1$s ورد. التالي من %2$s %3$s.</item>
+    </plurals>
+    <plurals name="running_downloads">
+        <item quantity="one">تنزيل واحد جارٍ</item>
+        <item quantity="two">تنزيلان جاريان</item>
+        <item quantity="few">%1$s تنزيلات جارية</item>
+        <item quantity="many">%1$s تنزيلًا جاريًا</item>
+        <item quantity="other">%1$s تنزيل جارٍ</item>
+    </plurals>
+    <plurals name="series_count">
+        <item quantity="one">سلسلة واحدة</item>
+        <item quantity="two">سلسلتان</item>
+        <item quantity="few">%1$s سلاسل</item>
+        <item quantity="many">%1$s سلسلة</item>
+        <item quantity="other">%1$s سلسلة</item>
+    </plurals>
+    <plurals name="lessons_count">
+        <item quantity="one">درس واحد</item>
+        <item quantity="two">درسان</item>
+        <item quantity="few">%1$s دروس</item>
+        <item quantity="many">%1$s درسًا</item>
+        <item quantity="other">%1$s درس</item>
+    </plurals>
+    <plurals name="every_hours">
+        <item quantity="one">كل ساعة</item>
+        <item quantity="two">كل ساعتين</item>
+        <item quantity="few">كل %1$s ساعات</item>
+        <item quantity="many">كل %1$s ساعة</item>
+        <item quantity="other">كل %1$s ساعة</item>
+    </plurals>
+</resources>

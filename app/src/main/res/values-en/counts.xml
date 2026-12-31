@@ -1,0 +1,90 @@
+<resources>
+    <plurals name="recitations_count">
+        <item quantity="one">%1$s recitation</item>
+        <item quantity="other">%1$s recitations</item>
+    </plurals>
+    <plurals name="sources_count">
+        <item quantity="one">%1$s source</item>
+        <item quantity="other">%1$s sources</item>
+    </plurals>
+    <plurals name="reciters_count">
+        <item quantity="one">%1$s reciter</item>
+        <item quantity="other">%1$s reciters</item>
+    </plurals>
+    <plurals name="surahs_count">
+        <item quantity="one">%1$s surah</item>
+        <item quantity="other">%1$s surahs</item>
+    </plurals>
+    <plurals name="verses_count">
+        <item quantity="one">%1$s verse</item>
+        <item quantity="other">%1$s verses</item>
+    </plurals>
+    <plurals name="translations_count">
+        <item quantity="one">%1$s translation</item>
+        <item quantity="other">%1$s translations</item>
+    </plurals>
+    <plurals name="recordings_count">
+        <item quantity="one">%1$s recording</item>
+        <item quantity="other">%1$s recordings</item>
+    </plurals>
+    <plurals name="days_count">
+        <item quantity="one">%1$s day</item>
+        <item quantity="other">%1$s days</item>
+    </plurals>
+    <plurals name="day_unit">
+        <item quantity="one">day</item>
+        <item quantity="other">days</item>
+    </plurals>
+    <plurals name="juz_count">
+        <item quantity="one">%1$s juz</item>
+        <item quantity="other">%1$s juz</item>
+    </plurals>
+    <plurals name="quarters_count">
+        <item quantity="one">%1$s quarter</item>
+        <item quantity="other">%1$s quarters</item>
+    </plurals>
+    <plurals name="streak_suffix">
+        <item quantity="one">" · %1$s day in a row"</item>
+        <item quantity="other">" · %1$s days in a row"</item>
+    </plurals>
+    <plurals name="khatma_late">
+        <item quantity="one">You are %1$s day behind your khatma</item>
+        <item quantity="other">You are %1$s days behind your khatma</item>
+    </plurals>
+    <plurals name="khatma_ahead">
+        <item quantity="one">You are %1$s day ahead of your khatma</item>
+        <item quantity="other">You are %1$s days ahead of your khatma</item>
+    </plurals>
+    <plurals name="merge_missed">
+        <item quantity="one">Merge %1$s reading into the days left</item>
+        <item quantity="other">Merge %1$s readings into the days left</item>
+    </plurals>
+    <plurals name="merged_to_limit">
+        <item quantity="one">You merged %1$s reading, a quarter of the khatma’s days and the most that can be merged.</item>
+        <item quantity="other">You merged %1$s readings, a quarter of the khatma’s days and the most that can be merged.</item>
+    </plurals>
+    <plurals name="still_late">
+        <item quantity="one">" You stay %1$s day behind."</item>
+        <item quantity="other">" You stay %1$s days behind."</item>
+    </plurals>
+    <plurals name="readings_left">
+        <item quantity="one">%1$s reading left. Next from %2$s %3$s.</item>
+        <item quantity="other">%1$s readings left. Next from %2$s %3$s.</item>
+    </plurals>
+    <plurals name="running_downloads">
+        <item quantity="one">%1$s download in progress</item>
+        <item quantity="other">%1$s downloads in progress</item>
+    </plurals>
+    <plurals name="series_count">
+        <item quantity="one">%1$s series</item>
+        <item quantity="other">%1$s series</item>
+    </plurals>
+    <plurals name="lessons_count">
+        <item quantity="one">%1$s lesson</item>
+        <item quantity="other">%1$s lessons</item>
+    </plurals>
+    <plurals name="every_hours">
+        <item quantity="one">Every hour</item>
+        <item quantity="other">Every %1$s hours</item>
+    </plurals>
+</resources>

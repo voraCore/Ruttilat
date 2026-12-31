@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One colour. Android 13 and later tints it with the wallpaper colours. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:name="word" android:scaleX="5.098" android:scaleY="5.098" android:translateX="23.653" android:translateY="30.225">
+        <path android:name="letter_ra" android:fillColor="#FFFFFF" android:pathData="@string/ruttilat_letter_ra" />
+        <path android:name="letters_ta_lam_ta" android:fillColor="#FFFFFF" android:pathData="@string/ruttilat_letters_ta_lam_ta" />
+        <path android:name="dot_first_right" android:fillColor="#FFFFFF" android:pathData="@string/ruttilat_dot_first_right" />
+        <path android:name="dot_first_left" android:fillColor="#FFFFFF" android:pathData="@string/ruttilat_dot_first_left" />
+        <path android:name="dot_last_right" android:fillColor="#FFFFFF" android:pathData="@string/ruttilat_dot_last_right" />
+        <path android:name="dot_last_left" android:fillColor="#FFFFFF" android:pathData="@string/ruttilat_dot_last_left" />
+        <path android:name="damma" android:fillColor="#FFFFFF" android:pathData="@string/ruttilat_damma" />
+        <path android:name="shadda" android:fillColor="#FFFFFF" android:pathData="@string/ruttilat_shadda" />
+        <path android:name="kasra" android:fillColor="#FFFFFF" android:pathData="@string/ruttilat_kasra" />
+        <path android:name="fatha" android:fillColor="#FFFFFF" android:pathData="@string/ruttilat_fatha" />
+        <path android:name="sukun" android:fillColor="#FFFFFF" android:pathData="@string/ruttilat_sukun" />
+    </group>
+</vector>

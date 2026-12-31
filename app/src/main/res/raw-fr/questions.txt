@@ -1,0 +1,54 @@
+# Questions et réponses
+@ 31 décembre 2026
+
+## Comment créer la vidéo d’un verset ?
+Dans « Studio », touchez « Nouvelle vidéo » et choisissez la sourate, les versets et le récitateur. Modifiez le texte, le fond, le découpage et la traduction depuis la barre sous l’aperçu, et choisissez les mots de chaque image dans « Versets », puis « Découpage », même des mots déjà lus. Touchez ensuite « Exporter ». Sous Android 10 et versions ultérieures, la vidéo est enregistrée dans Movies/Ruttilat ; sur les versions plus anciennes, vous choisissez l’emplacement. Pour garder l’instant affiché en image, ouvrez le menu de l’éditeur. Le format est vertical, publication, carré ou horizontal.
+
+## Comment écrire le nom de ma page sur la vidéo ?
+Dans « Calques », touchez « Ajouter un texte », puis changez sa couleur, sa place et son moment, ou déplacez-le dans l’aperçu. Pour reprendre la même apparence dans d’autres vidéos, ouvrez « Modèles » et touchez « Garder comme modèle ».
+
+## Comment minuter les mots moi-même ?
+Ouvrez le projet, puis « Minutage des mots ». Choisissez un verset et touchez l’écran à chaque mot pendant la récitation, puis déplacez les limites sur l’onde sonore. Sur la même page, vous divisez un verset long, réunissez des versets courts et minutez la traduction. Le texte du verset ne change pas.
+
+## Comment minuter une récitation qui ne l’est pas ?
+Choisissez l’enregistrement comme récitateur du projet, puis choisissez de minuter ses versets, ou « Son et image seulement » pour une vidéo sans versets. Sur la page de minutage, marquez le début et la fin de chaque verset, le son en marche ou arrêté, puis faites glisser les bords pour corriger. « Tracer les calques » place tous les versets sur l’onde en une fois, pour les ajuster en écoutant. Laissez un silence entre les versets ou joignez-les, et divisez un long verset en parties. Ce que vous minutez est gardé dans un fichier à part que vous choisirez ensuite, et l’enregistrement ne change pas.
+
+## Puis-je prendre le son de YouTube ?
+Non. Les conditions de YouTube interdisent de télécharger son son, et Ruttilat ne le fait pas. Collez un lien direct vers un fichier audio ou vidéo, ou choisissez un fichier de votre appareil.
+
+## Comment terminer le travail dans un logiciel de montage ?
+Dans « Exporter », ouvrez « Son et minutage » et choisissez le logiciel : AbsentMotion ou CapCraft sur le téléphone, CapCut, Final Cut Pro ou DaVinci Resolve sur ordinateur. Les versets, la traduction et les détails y arrivent en textes modifiables, avec le son, le fond, la police du Mushaf et un guide. Ruttilat indique avant l’export ce que le logiciel ne reçoit pas. Pour les autres, il y a des fichiers simples comme SRT.
+
+## Où retrouver ce que j’ai gardé pour moi ?
+Dans « Mon contenu », depuis le studio, le lecteur et la télévision. Vous y ajoutez depuis « Exporter », « Son et minutage », puis « Garder dans Ruttilat ». La récitation reste sur votre appareil avec son minutage et fonctionne hors connexion.
+
+## Quelle est la différence entre les deux Mushafs de Warsh ?
+Les deux suivent la riwaya de Warsh d’après Nafi, et leurs mots sont les mêmes. L’écriture, le nombre de pages et la numérotation de certains versets diffèrent.
+- « Voie d’al-Azraq » : les pages d’un Mushaf imprimé telles quelles, 706 pages. Chaque page est récupérée à son ouverture et reste sur votre appareil.
+- « Écriture de Médine » : 604 pages dans l’application. Le point du fa y est sous la lettre, le qaf a un seul point au-dessus, et le fa, le qaf et le noun n’ont pas de points en fin de mot. C’est l’écriture du Mushaf lui-même, rien ne manque à l’affichage.
+- Quand vous passez de l’un à l’autre, votre place et vos signets restent sur le même verset.
+
+## Pourquoi un récitateur n’apparaît-il pas dans le Mushaf ou le studio ?
+Chaque source montre cinq récitateurs. Touchez son nom pour voir toute sa liste, ou écrivez un nom pour le chercher dans toutes les sources. « Ordre des sources » permet d’épingler en premier la source voulue.
+Le Mushaf montre les récitations dont la synchronisation est publiée, mot à mot ou verset par verset, dans votre riwaya, car le texte suit la voix. Dans le studio, choisissez parmi les sources, vos listes, vos favoris, ou avec un lien ou un fichier à vous. Depuis tout enregistrement de l’application, ouvrez les trois points et touchez « Utiliser dans le studio ». Tous les récitateurs sont dans « Lecteur » pour l’écoute.
+
+## Qu’est-ce qui fonctionne sans connexion ?
+Le Mushaf de Warsh en écriture de Médine, les Mushafs et récitations téléchargés, les projets dont la récitation a déjà été récupérée et votre contenu gardé. Les pages lues et le texte des versets écoutés restent aussi, sauf si vous désactivez cela dans les réglages. Pour télécharger ou supprimer un Mushaf entier ou des récitations, ouvrez « Plus », puis « Gérer les téléchargements ».
+
+## Comment tout transférer sur un autre téléphone ?
+Dans « Plus », puis « Sauvegarde », enregistrez un fichier, puis restaurez-le au même endroit sur l’autre téléphone. Le fichier ne contient ni les récitations téléchargées, ni votre contenu gardé, ni vos images et vidéos.
+
+## Comment utiliser la télévision ?
+Dans « Lecteur », ouvrez « Télévision » et choisissez le récitateur et les sourates. Vous pouvez changer le fond pendant la lecture et aller à n’importe quelle sourate ou verset. Un cycle enregistré reprend là où il s’est arrêté. Pendant l’écoute, le bouton d’écran du lecteur affiche la même récitation, et vous revenez au lecteur au même endroit. Dans « Apparence de la télévision », vous pouvez afficher le nom du récitateur et garder fixes les éléments de votre choix : verset, traduction ou détails.
+
+## Pourquoi ne reçois-je pas le rappel de lecture ?
+Vérifiez que le rappel est activé dans la page de la khatma et que les notifications de Ruttilat sont autorisées dans les réglages du téléphone. Aucun rappel n’arrive un jour dont la lecture est faite. Certains téléphones arrêtent les applications pour économiser la batterie ; excluez Ruttilat.
+
+## Ruttilat sait-il qui l’utilise ?
+Non. Une fois par jour au plus, l’application signale à son site qu’elle a été ouverte, afin de connaître le nombre d’utilisateurs et leurs pays. Aucun nom ni identifiant de votre appareil n’est envoyé, et l’adresse réseau n’est pas gardée, seulement le total. Désactivez-le dans « Plus », puis « Participer au comptage des utilisateurs ».
+
+## Tout est-il gratuit ?
+Oui. Il n’y a ni compte, ni publicité, ni fonction payante.
+
+## Où signaler un problème ?
+Dans la communauté Ruttilat sur Discord, ou sur la page des problèmes sur GitHub. Indiquez le modèle du téléphone, la version d’Android et ce que vous faisiez.

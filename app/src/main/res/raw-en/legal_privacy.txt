@@ -1,0 +1,60 @@
+# Privacy policy
+@ 31 December 2026
+
+- No account, no advertising and no tracking. The app counts its users without names or identifiers, and you can turn that off.
+- Your projects, your khatma and your media stay on your device.
+- The app contacts the publishers of the Quran and its recitations only to fetch what you open.
+- You can delete everything from inside the app or from the Android settings.
+
+## Who we are and what this policy covers
+This policy explains how the Ruttilat app for Android devices, and its website ruttilat.pages.dev, handle your data. It is developed by Ahmed Hayani.
+
+## What is kept on your device
+Ruttilat keeps the following in its own space on the device. It sends none of it to the developer or to any server of the developer.
+- Mushaf: your riwayah, the last page you read, your bookmarks, the pages you downloaded or read, the fonts, and the tafsir and translations you opened.
+- Khatma: its start, the daily amount, what you have completed and the reminder time.
+- Wisdom and reflections: the texts you wrote yourself, and the times of its notification if you turned it on.
+- Player: lists, favourite reciters, the reciters you heard last, your place in the recitation, the text of the verses you heard, and the recordings you downloaded.
+- Television: the cycles you saved, where each one stopped, the background you chose, and whether the name is shown and fixed. If the background is a picture or video from your device, a link to it is kept, not a copy.
+- Studio: projects with their texts, timing and styling, links to the pictures and videos you chose, and the looks and recitations you kept for yourself with their times.
+- Preferences, and temporary copies of publishers’ lists and reciters’ pictures that make the next opening faster.
+
+## What leaves your device
+When you open a surah, a recitation, a tafsir or a translation, the app asks its publisher for it directly over HTTPS. The publisher receives what any request over the internet carries: the network address, the name and version of the app, and the content asked for, such as the number of the surah or the reciter. Each publisher applies its own policy to what it receives.
+The request does not carry your name, your email address or any identifier of you or your device, and Ruttilat adds no tracking identifier.
+- The Hafs text, the pages of its Mushaf, translations, tafsir and fonts: Quran.com and Quran Foundation.
+- The Warsh Mushaf in the Madinah script is inside the app and is requested from no one. The pages of the Warsh Mushaf by the way of al-Azraq are requested from quranpedia.net when you open or download them.
+- Recitations: Quran.com, MP3Quran, Way2Quran, QuranicAudio, AlQuran Cloud, QUD, TVQuran, the recitations of the two Harams, EveryAyah, SurahQuran, Assabile, Quran Central, Midad (midad.com), Mazameer (mazameer.com) and the Internet Archive, and the hosting sites they point to.
+- Lessons: Assabile, when you open the section or a lesson.
+- Word and verse timing: the publisher itself, or data published on GitHub and Hugging Face.
+- If a publisher stops answering at all of its known addresses, the app reads a public file on the Ruttilat website that states its new address. This does not happen while the sources work.
+- Wisdom and reflections: the app reads a public file from the Ruttilat site with the texts that were added, once a day at most, if you open their page, place their widget or turn on their notification. The request carries nothing about you.
+~ Updates: the app asks the Ruttilat site for a newer version and downloads it from the official releases page on GitHub over Wi-Fi, or over mobile data after you agree. The request carries nothing about you.
+- Counting users: when the app is opened, and once a day at most, it tells the Ruttilat site that it was opened: whether this is the first time today, this week, this month or since it was installed, with the version of the app, where it was downloaded from and the language of its interface. The site knows the country from the connection. No name, number or identifier of the device is sent, and the network address is not kept, only a total for each day and country. You turn it off in “More”, then “Take part in counting users”.
+- Ruttilat news: the app reads a public file from its site with news and coming updates, when it is opened, and every few hours if you turn on their notification. The request carries nothing about you.
+- A sound link you paste in the Studio: the app asks the site the link points to for the file, and keeps it on your device.
+- Previews on the website: when you play them, your browser asks Quran.com for the text and QuranicAudio for the sound. The website uses no cookies and no measuring tools for its visitors.
+
+## Your own media
+You choose pictures and videos in the Android photo picker, so Ruttilat reaches only what you chose. They are processed and exported on the device and are not uploaded anywhere. The exported video is saved in the Movies/Ruttilat folder on Android 10 and later, and in the place you choose on earlier versions. Pictures are saved in Pictures/Ruttilat, and files for editing programs in Download/Ruttilat or where you choose. What you open in another program falls under that program’s terms.
+
+## Backup and moving to another device
+Ruttilat’s data is not copied to a cloud account. “Backup” saves a file in the place you choose. When you move your data directly between two phones on Android 12 or later, the settings, the khatma, the projects and the lists move with it. Downloaded files do not.
+
+## Crashes and diagnosis
+Ruttilat sends no crash reports. If it stops by itself, it writes the technical reason to a file on your device only and shows it to you at the next opening. The file holds no file names and no addresses, and it reaches no one unless you copy it and send it yourself. If crash reporting is turned on in Android or in the app store, the platform may send a report according to its own settings and policy.
+
+## Links and support
+Links to Discord, Instagram, GitHub and the pages for supporting the development open outside Ruttilat after you tap them, and the terms of their owners apply. Financial support is optional and takes place outside the app. Ruttilat does not see payment details.
+
+## Children
+The app suits all ages and asks no one for personal information. External services may set an age limit.
+
+## Deletion and control
+Your data is entirely yours, on your device.
+- Delete a project, a look, a list, a download, a khatma or content you kept where it stands inside the app.
+- Clear the cache in the Android settings to delete the temporary lists and pictures.
+- Clear the app’s data or uninstall it to delete everything it kept. Exported videos, pictures and files and your original files stay.
+
+## Changes and contact
+The date at the top of the page changes with every change to this policy. For any question about privacy, write to ah.hayani.bus@gmail.com.

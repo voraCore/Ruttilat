@@ -1,0 +1,60 @@
+# Politique de confidentialité
+@ 31 décembre 2026
+
+- Aucun compte, aucune publicité, aucun suivi. L’application compte ses utilisateurs sans nom ni identifiant, et vous pouvez l’arrêter.
+- Vos projets, votre khatma et vos médias restent sur votre appareil.
+- L’application ne contacte les éditeurs du Coran et des récitations que pour obtenir ce que vous ouvrez.
+- Vous pouvez tout supprimer depuis l’application ou depuis les paramètres d’Android.
+
+## Qui nous sommes et ce que couvre cette politique
+Cette politique explique comment l’application Ruttilat pour les appareils Android, et son site ruttilat.pages.dev, traitent vos données. Elle est développée par Ahmed Hayani.
+
+## Ce qui est conservé sur votre appareil
+Ruttilat conserve ce qui suit dans son propre espace sur l’appareil. Rien n’est envoyé au développeur ni à un serveur du développeur.
+- Mushaf : votre riwaya, la dernière page lue, vos signets, les pages téléchargées ou lues, les polices, le tafsir et les traductions que vous avez ouverts.
+- Khatma : son début, la quantité quotidienne, ce que vous avez terminé et l’heure du rappel.
+- Sagesses et réflexions : les textes que vous avez écrits et les heures de leur notification si vous l’avez activée.
+- Lecteur : les listes, les récitateurs favoris, les derniers récitateurs écoutés, votre position dans la récitation, le texte des versets écoutés et les enregistrements téléchargés.
+- Télévision : les cycles enregistrés, l’endroit où chacun s’est arrêté, le fond choisi, et l’affichage et la fixation du nom. Si le fond est une image ou une vidéo de votre appareil, un lien est conservé, pas une copie.
+- Studio : les projets avec leurs textes, leur minutage et leur mise en forme, les liens vers les images et vidéos choisies, et les modèles et récitations que vous avez gardés avec leur minutage.
+- Les préférences, et des copies temporaires des listes des éditeurs et des portraits des récitateurs, qui accélèrent l’ouverture suivante.
+
+## Ce qui quitte votre appareil
+Lorsque vous ouvrez une sourate, une récitation, un tafsir ou une traduction, l’application les demande directement à leur éditeur par HTTPS. L’éditeur reçoit ce que transmet toute requête sur Internet : l’adresse réseau, le nom et la version de l’application, et le contenu demandé, comme le numéro de la sourate ou du récitateur. Chaque éditeur applique sa propre politique à ce qu’il reçoit.
+La requête ne contient ni votre nom, ni votre adresse e-mail, ni aucun identifiant de vous ou de votre appareil, et Ruttilat n’ajoute aucun identifiant de suivi.
+- Le texte de Hafs, les pages de son Mushaf, les traductions, le tafsir et les polices : Quran.com et Quran Foundation.
+- Le Mushaf de Warsh en écriture de Médine est dans l’application et n’est demandé à personne. Les pages du Mushaf de Warsh, voie d’al-Azraq, sont demandées à quranpedia.net quand vous les ouvrez ou les téléchargez.
+- Les récitations : Quran.com, MP3Quran, Way2Quran, QuranicAudio, AlQuran Cloud, QUD, TVQuran, les récitations des Deux Mosquées, EveryAyah, SurahQuran, Assabile, Quran Central, Midad (midad.com), Mazameer (mazameer.com) et Internet Archive, ainsi que les sites d’hébergement auxquels ils renvoient.
+- Les leçons : Assabile, quand vous ouvrez la section ou une leçon.
+- Le minutage des mots et des versets : l’éditeur lui-même, ou des données publiées sur GitHub et Hugging Face.
+- Si un éditeur ne répond plus à aucune de ses adresses connues, l’application lit un fichier public du site de Ruttilat qui indique sa nouvelle adresse. Cela n’arrive pas tant que les sources fonctionnent.
+- Sagesses et réflexions : l’application lit sur le site de Ruttilat un fichier public contenant les textes ajoutés, une fois par jour au plus, si vous ouvrez leur page, placez leur widget ou activez leur notification. La demande ne contient rien sur vous.
+~ Mise à jour : l’application demande au site de Ruttilat s’il existe une version plus récente et la télécharge depuis la page officielle des versions sur GitHub en Wi-Fi, ou en données mobiles après votre accord. La demande ne contient rien sur vous.
+- Comptage des utilisateurs : à l’ouverture, et une fois par jour au plus, l’application signale au site de Ruttilat qu’elle a été ouverte : si c’est la première fois aujourd’hui, cette semaine, ce mois-ci ou depuis l’installation, avec la version de l’application, l’endroit d’où elle a été téléchargée et la langue de son interface. Le site connaît le pays par la connexion. Aucun nom, numéro ni identifiant de l’appareil n’est envoyé, et l’adresse réseau n’est pas conservée, seulement un total par jour et par pays. Vous l’arrêtez dans « Plus », puis « Participer au comptage des utilisateurs ».
+- Actualités de Ruttilat : l’application lit sur son site un fichier public contenant les nouvelles et les mises à jour à venir, à son ouverture, et toutes les quelques heures si vous activez leur notification. La demande ne contient rien sur vous.
+- Un lien de son collé dans le Studio : l’application demande le fichier au site indiqué par le lien et le garde sur votre appareil.
+- Les aperçus du site : lorsque vous les lancez, votre navigateur demande le texte à Quran.com et le son à QuranicAudio. Le site n’utilise ni cookies ni outils de mesure pour ses visiteurs.
+
+## Vos propres médias
+Vous choisissez les images et les vidéos dans le sélecteur de photos d’Android : Ruttilat n’accède qu’à ce que vous avez choisi. Elles sont traitées et exportées sur l’appareil et ne sont envoyées nulle part. La vidéo exportée est enregistrée dans le dossier Movies/Ruttilat sur Android 10 et versions ultérieures, et à l’emplacement de votre choix sur les versions antérieures. Les images vont dans Pictures/Ruttilat, et les fichiers pour les logiciels de montage dans Download/Ruttilat ou à l’endroit choisi. Ce que vous ouvrez dans un autre logiciel relève de ses conditions.
+
+## Sauvegarde et changement d’appareil
+Les données de Ruttilat ne sont pas copiées vers un compte en ligne. « Sauvegarde » enregistre un fichier à l’endroit que vous choisissez. Lorsque vous transférez vos données directement entre deux téléphones sous Android 12 ou ultérieur, les réglages, la khatma, les projets et les listes suivent. Les fichiers téléchargés ne suivent pas.
+
+## Pannes et diagnostic
+Ruttilat n’envoie aucun rapport de panne. S’il s’arrête de lui-même, il écrit la raison technique dans un fichier sur votre appareil uniquement et vous la montre à l’ouverture suivante. Ce fichier ne contient ni noms de fichiers ni adresses, et ne parvient à personne à moins que vous ne le copiiez et ne l’envoyiez vous-même. Si l’envoi de rapports est activé dans Android ou dans la boutique d’applications, la plateforme peut envoyer un rapport selon ses propres réglages et sa propre politique.
+
+## Liens et soutien
+Les liens vers Discord, Instagram, GitHub et les pages de soutien au développement s’ouvrent en dehors de Ruttilat après votre appui, et les conditions de leurs propriétaires s’appliquent. Le soutien financier est facultatif et se fait en dehors de l’application. Ruttilat ne voit pas les données de paiement.
+
+## Enfants
+L’application convient à tous les âges et ne demande d’informations personnelles à personne. Les services externes peuvent fixer un âge minimum.
+
+## Suppression et contrôle
+Vos données vous appartiennent entièrement, sur votre appareil.
+- Supprimez un projet, un modèle, une liste, un téléchargement, une khatma ou un contenu gardé là où il se trouve dans l’application.
+- Videz le cache dans les paramètres d’Android pour supprimer les listes et images temporaires.
+- Effacez les données de l’application ou désinstallez-la pour supprimer tout ce qu’elle a conservé. Les vidéos, images et fichiers exportés et vos fichiers d’origine restent.
+
+## Modifications et contact
+La date en haut de la page change à chaque modification de cette politique. Pour toute question sur la confidentialité, écrivez à ah.hayani.bus@gmail.com.

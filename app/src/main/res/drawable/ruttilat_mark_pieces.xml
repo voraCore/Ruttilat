@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The word before it is written: every stroke waits behind a closed box. Android shows only the 192 dp circle in the middle, and the word stays inside it. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="288dp" android:height="288dp"
+    android:viewportWidth="288" android:viewportHeight="288">
+    <group android:name="word" android:scaleX="14.777" android:scaleY="14.777" android:translateX="56.032" android:translateY="75.082">
+        <group>
+            <clip-path android:name="letter_ra_stroke_1" android:pathData="M9.5,3.9H10.6V3.9H9.5Z" />
+            <path android:name="letter_ra_1" android:pathData="@string/ruttilat_letter_ra">
+                <aapt:attr name="android:fillColor">
+                    <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="0" android:endY="9.1" android:startColor="@color/ruttilat_ink_top" android:endColor="@color/ruttilat_ink_bottom" />
+                </aapt:attr>
+            </path>
+        </group>
+        <group>
+            <clip-path android:name="letter_ra_stroke_2" android:pathData="M9.6,8.05H9.6V9.15H9.6Z" />
+            <path android:name="letter_ra_2" android:pathData="@string/ruttilat_letter_ra">
+                <aapt:attr name="android:fillColor">
+                    <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="0" android:endY="9.1" android:startColor="@color/ruttilat_ink_top" android:endColor="@color/ruttilat_ink_bottom" />
+                </aapt:attr>
+            </path>
+        </group>
+        <group>
+            <clip-path android:name="letters_ta_lam_ta_stroke_1" android:pathData="M7.45,3.9H8.55V3.9H7.45Z" />
+            <path android:name="letters_ta_lam_ta_1" android:pathData="@string/ruttilat_letters_ta_lam_ta">
+                <aapt:attr name="android:fillColor">
+                    <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="0" android:endY="9.1" android:startColor="@color/ruttilat_ink_top" android:endColor="@color/ruttilat_ink_bottom" />
+                </aapt:attr>
+            </path>
+        </group>
+        <group>
+            <clip-path android:name="letters_ta_lam_ta_stroke_2" android:pathData="M7.5,5.95H7.5V7.05H7.5Z" />
+            <path android:name="letters_ta_lam_ta_2" android:pathData="@string/ruttilat_letters_ta_lam_ta">
+                <aapt:attr name="android:fillColor">
+                    <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="0" android:endY="9.1" android:startColor="@color/ruttilat_ink_top" android:endColor="@color/ruttilat_ink_bottom" />
+                </aapt:attr>
+            </path>
+        </group>
+        <group>
+            <clip-path android:name="letters_ta_lam_ta_stroke_3" android:pathData="M4.55,6.05H5.65V6.05H4.55Z" />
+            <path android:name="letters_ta_lam_ta_3" android:pathData="@string/ruttilat_letters_ta_lam_ta">
+                <aapt:attr name="android:fillColor">
+                    <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="0" android:endY="9.1" android:startColor="@color/ruttilat_ink_top" android:endColor="@color/ruttilat_ink_bottom" />
+                </aapt:attr>
+            </path>
+        </group>
+        <group>
+            <clip-path android:name="letters_ta_lam_ta_stroke_4" android:pathData="M-0.05,6H1.05V6H-0.05Z" />
+            <path android:name="letters_ta_lam_ta_4" android:pathData="@string/ruttilat_letters_ta_lam_ta">
+                <aapt:attr name="android:fillColor">
+                    <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="0" android:endY="9.1" android:startColor="@color/ruttilat_ink_top" android:endColor="@color/ruttilat_ink_bottom" />
+                </aapt:attr>
+            </path>
+        </group>
+        <group android:name="dot_first_right_press" android:pivotX="8.68" android:pivotY="2.45" android:scaleX="0" android:scaleY="0">
+            <path android:name="dot_first_right" android:pathData="@string/ruttilat_dot_first_right">
+                <aapt:attr name="android:fillColor">
+                    <gradient android:type="linear" android:startX="0" android:startY="1.9" android:endX="0" android:endY="4.8" android:startColor="@color/ruttilat_dot_top" android:endColor="@color/ruttilat_dot_bottom" />
+                </aapt:attr>
+            </path>
+        </group>
+        <group android:name="dot_first_left_press" android:pivotX="7.32" android:pivotY="2.45" android:scaleX="0" android:scaleY="0">
+            <path android:name="dot_first_left" android:pathData="@string/ruttilat_dot_first_left">
+                <aapt:attr name="android:fillColor">
+                    <gradient android:type="linear" android:startX="0" android:startY="1.9" android:endX="0" android:endY="4.8" android:startColor="@color/ruttilat_dot_top" android:endColor="@color/ruttilat_dot_bottom" />
+                </aapt:attr>
+            </path>
+        </group>
+        <group android:name="dot_last_right_press" android:pivotX="3.48" android:pivotY="4.22" android:scaleX="0" android:scaleY="0">
+            <path android:name="dot_last_right" android:pathData="@string/ruttilat_dot_last_right">
+                <aapt:attr name="android:fillColor">
+                    <gradient android:type="linear" android:startX="0" android:startY="1.9" android:endX="0" android:endY="4.8" android:startColor="@color/ruttilat_dot_top" android:endColor="@color/ruttilat_dot_bottom" />
+                </aapt:attr>
+            </path>
+        </group>
+        <group android:name="dot_last_left_press" android:pivotX="2.12" android:pivotY="4.22" android:scaleX="0" android:scaleY="0">
+            <path android:name="dot_last_left" android:pathData="@string/ruttilat_dot_last_left">
+                <aapt:attr name="android:fillColor">
+                    <gradient android:type="linear" android:startX="0" android:startY="1.9" android:endX="0" android:endY="4.8" android:startColor="@color/ruttilat_dot_top" android:endColor="@color/ruttilat_dot_bottom" />
+                </aapt:attr>
+            </path>
+        </group>
+        <group>
+            <clip-path android:name="damma_stroke_1" android:pathData="M10.65,2.03H11.14V2.03H10.65Z" />
+            <path android:name="damma_1" android:fillColor="@color/ruttilat_vowel" android:pathData="@string/ruttilat_damma" />
+        </group>
+        <group>
+            <clip-path android:name="damma_stroke_2" android:pathData="M10.77,1.12H10.77V1.61H10.77Z" />
+            <path android:name="damma_2" android:fillColor="@color/ruttilat_vowel" android:pathData="@string/ruttilat_damma" />
+        </group>
+        <group>
+            <clip-path android:name="damma_stroke_3" android:pathData="M9.72,1.49H10.21V1.49H9.72Z" />
+            <path android:name="damma_3" android:fillColor="@color/ruttilat_vowel" android:pathData="@string/ruttilat_damma" />
+        </group>
+        <group>
+            <clip-path android:name="damma_stroke_4" android:pathData="M10.09,1.91H10.09V2.4H10.09Z" />
+            <path android:name="damma_4" android:fillColor="@color/ruttilat_vowel" android:pathData="@string/ruttilat_damma" />
+        </group>
+        <group>
+            <clip-path android:name="damma_stroke_5" android:pathData="M10.65,1.91H11.14V1.91H10.65Z" />
+            <path android:name="damma_5" android:fillColor="@color/ruttilat_vowel" android:pathData="@string/ruttilat_damma" />
+        </group>
+        <group>
+            <clip-path android:name="damma_stroke_6" android:pathData="M10.77,2.81H10.77V3.3H10.77Z" />
+            <path android:name="damma_6" android:fillColor="@color/ruttilat_vowel" android:pathData="@string/ruttilat_damma" />
+        </group>
+        <group>
+            <clip-path android:name="shadda_stroke_1" android:pathData="M9.02,-1.04H9.02V0.08H9.02Z" />
+            <path android:name="shadda_1" android:fillColor="@color/ruttilat_vowel" android:pathData="@string/ruttilat_shadda" />
+        </group>
+        <group>
+            <clip-path android:name="kasra_stroke_1" android:pathData="M8.86,0.403H8.86V1.437H8.86Z" />
+            <path android:name="kasra_1" android:fillColor="@color/ruttilat_vowel" android:pathData="@string/ruttilat_kasra" />
+        </group>
+        <group>
+            <clip-path android:name="fatha_stroke_1" android:pathData="M6.035,-1.663H6.035V-0.578H6.035Z" />
+            <path android:name="fatha_1" android:fillColor="@color/ruttilat_vowel" android:pathData="@string/ruttilat_fatha" />
+        </group>
+        <group>
+            <clip-path android:name="sukun_stroke_1" android:pathData="M3.47,1.66H3.47V2.15H3.47Z" />
+            <path android:name="sukun_1" android:fillColor="@color/ruttilat_vowel" android:pathData="@string/ruttilat_sukun" />
+        </group>
+        <group>
+            <clip-path android:name="sukun_stroke_2" android:pathData="M2.13,2.03H2.62V2.03H2.13Z" />
+            <path android:name="sukun_2" android:fillColor="@color/ruttilat_vowel" android:pathData="@string/ruttilat_sukun" />
+        </group>
+        <group>
+            <clip-path android:name="sukun_stroke_3" android:pathData="M2.5,2.51H2.5V3H2.5Z" />
+            <path android:name="sukun_3" android:fillColor="@color/ruttilat_vowel" android:pathData="@string/ruttilat_sukun" />
+        </group>
+        <group>
+            <clip-path android:name="sukun_stroke_4" android:pathData="M2.98,2.63H3.47V2.63H2.98Z" />
+            <path android:name="sukun_4" android:fillColor="@color/ruttilat_vowel" android:pathData="@string/ruttilat_sukun" />
+        </group>
+    </group>
+</vector>

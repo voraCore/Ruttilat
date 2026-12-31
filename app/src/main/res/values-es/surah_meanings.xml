@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- What the names of the surahs mean, as Quran.com publishes them. In the Arabic interface the line stays in Latin letters. -->
+    <string-array name="surah_meanings">
+        <item>La Apertura</item>
+        <item>La Vaca</item>
+        <item>La Familia de Imran</item>
+        <item>Las Mujeres</item>
+        <item>La Mesa Servida</item>
+        <item>Los Rebaños</item>
+        <item>Los Lugares Elevados</item>
+        <item>Los Botines de Guerra</item>
+        <item>El Arrepentimiento</item>
+        <item>Jonás</item>
+        <item>Hud</item>
+        <item>José</item>
+        <item>El Trueno</item>
+        <item>Abraham</item>
+        <item>Al-Hiyr</item>
+        <item>Las Abejas</item>
+        <item>El Viaje Nocturno</item>
+        <item>La Caverna</item>
+        <item>María</item>
+        <item>Ta-Ha</item>
+        <item>Los Profetas</item>
+        <item>La Peregrinación</item>
+        <item>Los Creyentes</item>
+        <item>La Luz</item>
+        <item>El Discernimiento</item>
+        <item>Los Poetas</item>
+        <item>Las Hormigas</item>
+        <item>Los Relatos</item>
+        <item>La Araña</item>
+        <item>Los Romanos</item>
+        <item>Luqmán</item>
+        <item>La Postración</item>
+        <item>Los Coligados</item>
+        <item>Saba</item>
+        <item>El Originador</item>
+        <item>Ya Sin</item>
+        <item>Los Que se Ponen en Filas</item>
+        <item>Sad</item>
+        <item>Los Grupos</item>
+        <item>El Perdonador</item>
+        <item>Se Han Expresado Con Claridad</item>
+        <item>La Consulta</item>
+        <item>Los Dorados</item>
+        <item>El Humo</item>
+        <item>La Arrodillada</item>
+        <item>Las Dunas</item>
+        <item>Muhammad</item>
+        <item>La Victoria</item>
+        <item>Los Aposentos Privados</item>
+        <item>Qaf</item>
+        <item>Los Que Levantan un Torbellino</item>
+        <item>El Monte</item>
+        <item>El Astro</item>
+        <item>La Luna</item>
+        <item>El Misericordioso</item>
+        <item>Lo Que ha de Ocurrir</item>
+        <item>El Hierro</item>
+        <item>La Discusión</item>
+        <item>La Concentración</item>
+        <item>La Examinada</item>
+        <item>La Fila</item>
+        <item>El Viernes</item>
+        <item>Los Hipócritas</item>
+        <item>El Desengaño</item>
+        <item>El Divorcio</item>
+        <item>La Prohibición</item>
+        <item>La Soberanía</item>
+        <item>El Cálamo</item>
+        <item>La Verdad Indefectible</item>
+        <item>Los Grados de Elevación</item>
+        <item>Noé</item>
+        <item>Los Genios</item>
+        <item>El Envuelto en El Manto</item>
+        <item>El Arropado</item>
+        <item>El Levantamiento</item>
+        <item>El Hombre</item>
+        <item>Los Que Son Enviados</item>
+        <item>La Noticia</item>
+        <item>Los Que Arrancan</item>
+        <item>Frunció El Ceño</item>
+        <item>El Arrollamiento</item>
+        <item>La Hendidura</item>
+        <item>Los Defraudadores</item>
+        <item>El Resquebrajamiento</item>
+        <item>Las Constelaciones</item>
+        <item>El Que Viene de Noche</item>
+        <item>El Altísimo</item>
+        <item>El Envolvente</item>
+        <item>La Aurora</item>
+        <item>El Territorio</item>
+        <item>El Sol</item>
+        <item>La Noche</item>
+        <item>La Claridad de La Mañana</item>
+        <item>No Te Hemos Abierto</item>
+        <item>Los Higos</item>
+        <item>El Coágulo</item>
+        <item>El Decreto</item>
+        <item>La Evidencia</item>
+        <item>El Temblor</item>
+        <item>Los Que Galopan</item>
+        <item>La Conmoción</item>
+        <item>La Rivalidad</item>
+        <item>El Tiempo</item>
+        <item>El Murmurador</item>
+        <item>El Elefante</item>
+        <item>Los Quraysh</item>
+        <item>La Ayuda Imprescindible</item>
+        <item>La Abundancia</item>
+        <item>Los Incrédulos</item>
+        <item>La Victoria</item>
+        <item>La Fibra</item>
+        <item>La Adoración Pura</item>
+        <item>El Rayar del Alba</item>
+        <item>Los Hombres</item>
+    </string-array>
+</resources>

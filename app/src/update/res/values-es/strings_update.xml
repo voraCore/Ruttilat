@@ -1,0 +1,26 @@
+<resources>
+    <string name="update_found">Hay una versión más reciente de Ruttilat</string>
+    <string name="update_size">%1$s MB, y esta conexión tiene datos limitados.</string>
+    <string name="update_download">Descargar e instalar</string>
+    <string name="update_loading">Descargando la versión nueva</string>
+    <string name="update_progress">%1$s %% de %2$s MB</string>
+    <string name="update_ready">La versión nueva está lista</string>
+    <string name="update_keeps">La ventana de instalación queda a la vista hasta que termina; luego pulse «Abrir». Sus proyectos y ajustes se conservan.</string>
+    <string name="update_waits">Se instala al terminar la recitación, la edición o la exportación.</string>
+    <string name="update_refused">La instalación no se completó. Puede intentarlo de nuevo.</string>
+    <string name="update_install">Instalar</string>
+    <string name="update_check">Comprobar la última versión</string>
+    <string name="update_title">Actualización de Ruttilat</string>
+    <string name="update_version">%1$s · %2$s, %3$s</string>
+    <string name="update_installed">Instalada en su dispositivo: %1$s</string>
+    <string name="update_looking">Comprobando la última versión</string>
+    <string name="update_latest">Tiene la última versión</string>
+    <string name="update_again">Comprobar de nuevo</string>
+    <string name="update_unreachable">No se pudo comprobar</string>
+    <string name="update_unreachable_about">Compruebe su conexión a Internet e inténtelo de nuevo.</string>
+    <string name="update_broken">La descarga no se completó. Compruebe su conexión; continuará donde se detuvo.</string>
+    <string name="update_opening">El sistema abre su ventana de instalación. Pulse en ella «Actualizar» y espere a que termine.</string>
+    <string name="update_browser">Descargar el archivo en el navegador</string>
+    <string name="update_done">Ruttilat se actualizó a la última versión</string>
+    <string name="update_done_about">Sus proyectos y ajustes se conservaron.</string>
+</resources>

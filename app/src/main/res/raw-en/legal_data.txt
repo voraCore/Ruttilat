@@ -1,0 +1,34 @@
+# Data and permissions
+@ 31 December 2026
+
+- Ruttilat does not ask for your location, camera, microphone or contacts.
+- It does not reach your files, only what you choose yourself.
+- Notifications are optional: for the daily reading reminder, “Wisdom and reflections”, news of the app, the playback buttons and download progress.
+
+## The permissions and the reason for each
+These are all the permissions the app declares.
+- Internet and network state: to fetch content, to know when the connection is lost, and to continue what stopped once it returns.
+- Notifications: for the daily reading reminder and “Wisdom and reflections” at the times you set, news of the app if you ask for them, the buttons that control the recitation, and the progress of downloads and exports. The app works fully if you refuse them.
+- Media playback and data transfer services, and keeping the processor awake: to play the recitation and to finish a download you started or a video you are exporting.
+- Knowing that the device restarted: only to set the daily reading reminder, “Wisdom and reflections” and, if you turned it on, the notification of news again. The app does not open itself.
+~ Installing packages: so that Ruttilat can update itself from its official site. It downloads the file and checks its fingerprint and signature. Installation starts only when you press, in the system’s own window in front of you, and no other app is installed.
+
+## Files and media
+Ruttilat does not ask for permission to read storage or to reach your photos and videos. When you add a picture or a video, the Android photo picker opens. The app reaches only what you chose and keeps access to it so that your project can be opened later. If the file is moved or deleted, it asks you to link it again.
+
+## What takes up space on your device
+You can see the size of each kind and delete it where it stands.
+- Pages of the Mushafs: about 95 MB for Hafs, 170 MB for Hafs in the colours of tajwid and 95 MB for Warsh by the way of al-Azraq, if you choose to download them whole. Warsh in the Madinah script is inside the app and needs no download.
+- Recitations in the player: from the saved list, or from “More”, then “Manage downloads”.
+- Studio packages: from “More”, then “Manage downloads”.
+- Your own content, the pages you have read and the text of the verses you have heard: from “More”, then “Manage downloads”.
+- An interrupted download: what arrived is kept for seven days so that it can continue, then deleted.
+
+## What Ruttilat does not do
+- It creates no account and asks for no sign-in.
+- It shows no advertising and does not use the advertising identifier.
+- It does not track you, and does not sell or share data. It counts its users as a total for each day and country, with no name and no identifier of your device, and you can turn that off in “More”.
+- It does not upload your projects or media.
+
+## Your rights
+Because your data is kept on your device, you are the one who reaches it, corrects it, moves it and deletes it, with no request to us. If you wrote us a message, you can ask for it to be deleted at ah.hayani.bus@gmail.com.

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The word رُتِّلَتْ in square Kufic. One unit is the thickness of a letter stroke. Every form of the logo reads its shapes from here. -->
+<resources>
+    <string name="ruttilat_letter_ra" translatable="false">M9.55,4.34L10.55,4L10.55,9.1L5.55,9.1L5.9,8.1L9.55,8.1Z</string>
+    <string name="ruttilat_letters_ta_lam_ta" translatable="false">M0,4.34L1,4L1,6L4.6,6L4.6,0.34L5.6,0L5.6,6L7.5,6L7.5,4.34L8.5,4L8.5,7L0,7Z</string>
+    <string name="ruttilat_dot_first_right" translatable="false">M8.13,2.45a0.55,0.55 0 1,0 1.1,0a0.55,0.55 0 1,0 -1.1,0Z</string>
+    <string name="ruttilat_dot_first_left" translatable="false">M6.77,2.45a0.55,0.55 0 1,0 1.1,0a0.55,0.55 0 1,0 -1.1,0Z</string>
+    <string name="ruttilat_dot_last_right" translatable="false">M2.93,4.22a0.55,0.55 0 1,0 1.1,0a0.55,0.55 0 1,0 -1.1,0Z</string>
+    <string name="ruttilat_dot_last_left" translatable="false">M1.57,4.22a0.55,0.55 0 1,0 1.1,0a0.55,0.55 0 1,0 -1.1,0Z</string>
+    <string name="ruttilat_damma" translatable="false">M9.78,1.18L11.08,1.18L11.08,3.24L9.42,3.24L9.553,2.87L10.71,2.87L10.71,2.34L9.78,2.34ZM10.15,1.55L10.15,1.97L10.71,1.97L10.71,1.55Z</string>
+    <string name="ruttilat_shadda" translatable="false">M7.04,-0.854L7.41,-0.98L7.41,-0.35L7.815,-0.35L7.815,-0.854L8.185,-0.98L8.185,-0.35L8.59,-0.35L8.59,-0.854L8.96,-0.98L8.96,0.02L7.04,0.02Z</string>
+    <string name="ruttilat_kasra" translatable="false">M7.2,1.007L8.8,0.463L8.8,0.833L7.2,1.377Z</string>
+    <string name="ruttilat_fatha" translatable="false">M4.225,-1.008L5.975,-1.603L5.975,-1.233L4.225,-0.637Z</string>
+    <string name="ruttilat_sukun" translatable="false">M2.19,1.72L3.41,1.72L3.41,2.94L2.19,2.94ZM2.56,2.09L2.56,2.57L3.04,2.57L3.04,2.09Z</string>
+    <string name="ruttilat_small_dots" translatable="false">M8.08,2.45a0.6,0.6 0 1,0 1.2,0a0.6,0.6 0 1,0 -1.2,0ZM6.72,2.45a0.6,0.6 0 1,0 1.2,0a0.6,0.6 0 1,0 -1.2,0ZM2.88,4.22a0.6,0.6 0 1,0 1.2,0a0.6,0.6 0 1,0 -1.2,0ZM1.52,4.22a0.6,0.6 0 1,0 1.2,0a0.6,0.6 0 1,0 -1.2,0Z</string>
+    <string name="ruttilat_small_marks" translatable="false">M9.75,0.5L11.5,0.5L11.5,3.3L9.45,3.3L9.63,2.8L11,2.8L11,2.06L9.75,2.06ZM10.25,1L10.25,1.56L11,1.56L11,1ZM6.55,-0.18L7.05,-0.35L7.05,0.6L7.65,0.6L7.65,-0.18L8.15,-0.35L8.15,0.6L8.75,0.6L8.75,-0.18L9.25,-0.35L9.25,1.1L6.55,1.1Z</string>
+</resources>

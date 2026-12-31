@@ -1,0 +1,39 @@
+# Terms of use
+@ 25 December 2026
+
+- Ruttilat is open source, and all of its features are available to everyone.
+- Keep the text of the Quran, its vowel marks and its attribution as they came from their source.
+- Publish only pictures and recitations you have the right to publish.
+- Review the video before you share it. You are responsible for what you publish.
+
+## Accepting the terms
+By using Ruttilat you agree to these terms, to the extent the law of your country allows. If you do not agree, uninstall the app.
+
+## What Ruttilat offers
+A Mushaf in the riwayat of Hafs and Warsh, a khatma with a daily reading, a player of recitations from many publishers, a television mode, and a studio that makes videos of Quran verses on the device. What you have downloaded works without a connection. The rest needs the internet.
+
+## The text of the Quran and the accuracy of the content
+Ruttilat shows the text, its writing, the tafsir and the translations as published by the sources named on the “Sources and content” page. Do not alter the verses, and do not present wording of your own as the text of the Quran.
+Ruttilat follows the words and verses with timing published by the owner of the recording or by a documented party, and does not invent timing that is missing. The text of one riwayah is never joined to a recording of another. Mistakes may occur at the source, so check the text, the sound and the timing before you publish, and tell us what you find.
+
+## Availability of the sources
+The publishers are independent of Ruttilat and may change or stop their content. Ruttilat looks for the new address, shows the last correct list when a source is down, and may continue the same recitation by the same reciter from another publisher and tell you so. This does not guarantee that every recording stays available.
+
+## Rights to recitations, fonts and media
+Recitations, translations, tafsir and fonts remain the property of their owners and are subject to their terms. Being able to listen or download inside Ruttilat does not give you the right to republish or sell a recording.
+You are responsible for the pictures and videos you add and the recitations you publish, and for obtaining the permission of their owners. Do not use Ruttilat to distort the Quran or to attribute words to someone who did not say them.
+
+## Licence of the code
+The code of Ruttilat is available under the BSD 2-Clause licence: you may use, change and distribute it while keeping the copyright notice and the text of the licence. The licence does not cover the Quran, the recitations, the fonts, or the name and logo of Ruttilat.
+
+## Your projects and files
+Projects are kept on your device only, and we cannot restore a project that was deleted. Export a copy of the project file and keep its original media, because the project file points to them and does not contain them. Exporting needs enough free space and a device that supports the chosen resolution.
+
+## Financial support
+Contributing is optional and unlocks no features. Payment, cancellation and refund are subject to the terms of the platform you choose.
+
+## Disclaimer
+Ruttilat is provided as it is, with no guarantee that it is free of errors or works on every device. We are not liable for damage resulting from its use, to the extent the law allows. These terms do not reduce any right that the law of your country protects.
+
+## Changes and contact
+The terms may change with new versions, and the date of the last update is at the top of the page. For questions, write to ah.hayani.bus@gmail.com or post in the Ruttilat community on Discord.

@@ -1,0 +1,34 @@
+# Données et autorisations
+@ 31 décembre 2026
+
+- Ruttilat ne demande ni la position, ni la caméra, ni le microphone, ni les contacts.
+- Il n’accède pas à vos fichiers, seulement à ceux que vous choisissez.
+- Les notifications sont facultatives : pour le rappel de la lecture, « Sagesses et réflexions », les nouvelles de l’application, les boutons de lecture et l’avancée des téléchargements.
+
+## Les autorisations et la raison de chacune
+Voici toutes les autorisations déclarées par l’application.
+- Internet et état du réseau : pour obtenir le contenu, savoir quand la connexion est coupée et reprendre ce qui s’est arrêté à son retour.
+- Notifications : pour le rappel de la lecture et « Sagesses et réflexions » aux heures que vous fixez, les nouvelles de l’application si vous les demandez, les boutons de contrôle de la récitation, et l’avancée des téléchargements et des exportations. L’application fonctionne entièrement si vous les refusez.
+- Services de lecture multimédia et de transfert, et maintien du processeur actif : pour lire la récitation et terminer un téléchargement commencé ou une vidéo en cours d’exportation.
+- Redémarrage de l’appareil : uniquement pour reprogrammer le rappel de la lecture, « Sagesses et réflexions » et, si vous l’avez activée, la notification des nouvelles. L’application ne s’ouvre pas d’elle-même.
+~ Installation de paquets : pour que Ruttilat se mette à jour depuis son site officiel. Il télécharge le fichier et vérifie son empreinte et sa signature. L’installation ne commence que lorsque vous appuyez, dans la fenêtre du système devant vous, et aucune autre application n’est installée.
+
+## Fichiers et médias
+Ruttilat ne demande pas l’autorisation de lire le stockage ni d’accéder à vos photos et vidéos. Lorsque vous ajoutez une image ou une vidéo, le sélecteur de photos d’Android s’ouvre. L’application n’accède qu’à ce que vous avez choisi et garde cet accès pour que votre projet puisse être rouvert. Si le fichier est déplacé ou supprimé, elle vous demande de le relier de nouveau.
+
+## Ce qui occupe l’espace de votre appareil
+Vous voyez la taille de chaque type et le supprimez là où il se trouve.
+- Pages des Mushafs : environ 95 Mo pour Hafs, 170 Mo pour Hafs aux couleurs du tajwid et 95 Mo pour Warsh, voie d’al-Azraq, si vous choisissez de les télécharger en entier. Warsh en écriture de Médine est dans l’application et ne demande aucun téléchargement.
+- Récitations du lecteur : depuis la liste enregistrée, ou depuis « Plus », puis « Gérer les téléchargements ».
+- Paquets du studio : depuis « Plus », puis « Gérer les téléchargements ».
+- Votre contenu gardé, les pages lues et le texte des versets écoutés : dans « Plus », puis « Gérer les téléchargements ».
+- Téléchargement interrompu : ce qui est arrivé est conservé sept jours pour être repris, puis supprimé.
+
+## Ce que Ruttilat ne fait pas
+- Il ne crée pas de compte et ne demande pas de connexion.
+- Il n’affiche pas de publicité et n’utilise pas l’identifiant publicitaire.
+- Il ne vous suit pas, ne vend ni ne partage de données. Il compte ses utilisateurs par un total par jour et par pays, sans nom ni identifiant de votre appareil, et vous pouvez l’arrêter dans « Plus ».
+- Il n’envoie ni vos projets ni vos médias.
+
+## Vos droits
+Vos données étant conservées sur votre appareil, c’est vous qui y accédez, les corrigez, les déplacez et les supprimez, sans avoir à nous le demander. Si vous nous avez écrit, vous pouvez demander la suppression de votre message à ah.hayani.bus@gmail.com.
